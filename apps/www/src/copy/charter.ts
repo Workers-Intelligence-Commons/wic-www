@@ -27,7 +27,7 @@ export const charter: Localized<{
     status: "This text is a draft, to be decided by the representatives once the association is founded. It still has to be reviewed, and it will change more often than the constitution.",
     contents: "on this page",
     intro: [
-      "The charter is decided by the representatives (article 28 of the constitution). It changes more easily than the constitution, and can never contradict it.",
+      "The charter is decided by the college of representatives, by the qualified majority (article 8 of the constitution). It changes more easily than the constitution, and can never contradict it.",
       "Its lists are never closed. A case that is not listed is judged by article 23: what the help makes possible, for whom, how likely and how serious."
     ],
     sections: [
@@ -178,7 +178,7 @@ export const charter: Localized<{
     status: "Ce texte est un brouillon, décidé par les représentant·es une fois l'association fondée. Il doit encore être relu, et il changera plus souvent que la constitution.",
     contents: "sur cette page",
     intro: [
-      "La charte est décidée par les représentant·es (article 28 de la constitution). Elle change plus facilement que la constitution, et ne peut jamais la contredire.",
+      "La charte est décidée par le collège des représentant·es, à la majorité qualifiée (article 8 de la constitution). Elle change plus facilement que la constitution, et ne peut jamais la contredire.",
       "Ses listes ne sont jamais fermées. Un cas qui n'y figure pas se juge selon l'article 23 : ce que l'aide rend possible, pour qui, avec quelle probabilité et quelle gravité."
     ],
     sections: [
