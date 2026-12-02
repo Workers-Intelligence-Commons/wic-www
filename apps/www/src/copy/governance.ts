@@ -31,9 +31,9 @@ export const governance: Localized<{ title: string; description: string; lead: s
         ],
       },
       {
-        heading: "Representatives chosen by support",
+        heading: "Revocable delegation",
         paragraphs: [
-          "Representatives are chosen by the electors who support them, and since no one votes against a candidate, a majority cannot keep a minority from being represented. Each elector supports one candidate at a time, themselves included, and can change at any moment. A support ends after one year unless the elector confirms it. A candidate becomes a representative once supported by at least 5 % of the electors and by at least three people, and loses the seat at the end of the month in which they fall below that threshold.",
+          "The association works by revocable delegation: each elector entrusts their voice to one person and can take it back at any moment. Representatives are chosen by the electors who support them, and since no one votes against a candidate, a majority cannot keep a minority from being represented. Each elector supports one candidate at a time, themselves included. A support ends after one year unless the elector confirms it. A candidate becomes a representative once supported by at least 5 % of the electors and by at least three people, and loses the seat at the end of the month in which they fall below that threshold.",
           "The two founders are the first representatives, and from one year after the founding their seats depend on support like everyone else's.",
         ],
       },
@@ -100,9 +100,9 @@ export const governance: Localized<{ title: string; description: string; lead: s
         ],
       },
       {
-        heading: "Des représentant·es choisi·es par leurs soutiens",
+        heading: "Une délégation révocable",
         paragraphs: [
-          "Les représentant·es sont choisi·es par les électeur·ices qui les soutiennent, et comme personne ne vote contre une candidature, une majorité ne peut pas empêcher une minorité d'être représentée. Chaque électeur·ice soutient une seule candidature à la fois, la sienne comprise, et peut changer à tout moment. Un soutien prend fin au bout d'un an, sauf si l'électeur·ice le confirme. Un·e candidat·e devient représentant·e dès qu'elle ou il réunit le soutien d'au moins 5 % des électeur·ices et d'au moins trois personnes, et perd son siège à la fin du mois où elle ou il passe sous ce seuil.",
+          "L'association fonctionne par délégation révocable : chaque électeur·ice confie sa voix à une personne et peut la reprendre à tout moment. Les représentant·es sont choisi·es par les électeur·ices qui les soutiennent, et comme personne ne vote contre une candidature, une majorité ne peut pas empêcher une minorité d'être représentée. Chaque électeur·ice soutient une seule candidature à la fois, la sienne comprise. Un soutien prend fin au bout d'un an, sauf si l'électeur·ice le confirme. Un·e candidat·e devient représentant·e dès qu'elle ou il réunit le soutien d'au moins 5 % des électeur·ices et d'au moins trois personnes, et perd son siège à la fin du mois où elle ou il passe sous ce seuil.",
           "Les deux fondateur·ices sont les premier·es représentant·es, et un an après la fondation, leur siège dépend de leurs soutiens, comme celui des autres.",
         ],
       },
