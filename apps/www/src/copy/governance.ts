@@ -62,7 +62,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "A monthly plan checked against the constitution",
         paragraphs: [
-          "Each month the president publishes what they intend to do and the budget for it, and the representatives vote on a single question: does this respect the constitution? If a third say no, the plan is suspended and discussed. If two thirds say no, it is cancelled.",
+          "Each month the president publishes what they intend to do and the budget for it, and the representatives vote on a single question: does this respect the constitution? Each representative can vote yes, no or blank, abstain or not vote, and only the no votes decide. If at least a third of the college's members vote no, the plan is suspended and discussed, and if at least two thirds vote no, it is cancelled. Otherwise the plan is approved.",
           "A third of the electors can also put a topic to the representatives' vote at the next monthly plan.",
         ],
       },
@@ -77,7 +77,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "Changing the rules, dissolving the association",
         paragraphs: [
-          "The college adopts the first version of the constitution at its first meeting, by a reinforced majority. The constitution and the bylaws change only by a reinforced majority of the college, and the charters by a qualified majority of the college. Even with those majorities, no change can allow profits to be distributed.",
+          "The college holds its first meeting after the founding meeting, and adopts the first version of the constitution there, by a reinforced majority. The constitution and the bylaws change only by a reinforced majority of the college, and the charters by a qualified majority of the college. Even with those majorities, no change can allow profits to be distributed.",
           "Dissolving the association takes two votes: a qualified majority of the college, then a simple majority of the electorate. After a dissolution, the association's assets go to another non-profit with a close purpose, never to a member.",
         ],
       },
@@ -139,7 +139,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "Un plan mensuel confronté à la constitution",
         paragraphs: [
-          "Chaque mois, la présidence publie ce qu'elle compte faire et le budget correspondant, et les représentant·es votent sur une seule question : est-ce que cela respecte la constitution ? Si un tiers dit non, le plan est suspendu et discuté. Si deux tiers disent non, il est annulé.",
+          "Chaque mois, la présidence publie ce qu'elle compte faire et le budget correspondant, et les représentant·es votent sur une seule question : est-ce que cela respecte la constitution ? Chaque représentant·e peut voter oui, non ou blanc, s'abstenir ou ne pas voter, et seuls les votes non décident. Si au moins un tiers des membres du collège votent non, le plan est suspendu et discuté, et si au moins deux tiers votent non, il est annulé. Sinon, le plan est approuvé.",
           "Un tiers des électeur·ices peut aussi mettre un sujet au vote des représentant·es lors du plan mensuel suivant.",
         ],
       },
@@ -154,7 +154,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "Changer les règles, dissoudre l'association",
         paragraphs: [
-          "Le collège adopte la première version de la constitution lors de sa première réunion, à la majorité renforcée. La constitution et les statuts ne changent qu'à la majorité renforcée du collège, et les chartes à la majorité qualifiée du collège. Même à ces majorités, aucune modification ne peut permettre de distribuer des bénéfices.",
+          "Le collège tient sa première réunion après l'assemblée constitutive, et y adopte la première version de la constitution, à la majorité renforcée. La constitution et les statuts ne changent qu'à la majorité renforcée du collège, et les chartes à la majorité qualifiée du collège. Même à ces majorités, aucune modification ne peut permettre de distribuer des bénéfices.",
           "Dissoudre l'association demande deux votes : la majorité qualifiée du collège, puis la majorité simple du corps électoral. Après une dissolution, l'actif de l'association va à une autre structure non lucrative à l'objet proche, jamais à un membre.",
         ],
       },
