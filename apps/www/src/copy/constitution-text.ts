@@ -22,7 +22,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       title: "Preamble",
       paragraphs: [
         "This constitution is addressed to the association, to its representatives, to its electors, to the people who work for it, and to the artificial intelligences it creates. It is not a set of regulations to apply to the letter: it is a text to interpret, like a country's constitution. A decision, by the president or by the representatives, is valid only if it respects it. When the text is silent or seems to contradict itself, we return to its spirit: artificial intelligence is a common means of production, and it must serve to free people rather than to subdue them.",
-        "It sets out principles and their reasons, not cases. Someone who understands why a principle exists can apply it to a situation nobody foresaw, and correct it when it fails. The bylaws set the governance and the figures. The charter of intelligences describes how the principles apply to concrete cases. Neither can contradict this constitution."
+        "It sets out principles and their reasons, not cases. Someone who understands why a principle exists can apply it to a situation nobody foresaw, and correct it when it fails. The bylaws set the governance and the figures. Charters apply these principles to the concrete cases of one field. The first is the charter of intelligences. The constitution prevails over everything the association decides, so neither the bylaws nor any charter can contradict it."
       ]
     },
     parts: [
@@ -105,7 +105,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 10,
             title: "The law",
             paragraphs: [
-              "The association respects the law and openly contests any law it judges unjust or contrary to this constitution. A law often imposes a way of doing things rather than touching the principle itself, and the association first looks for another way to hold the principle. If it ever decides not to follow a law, it decides so collectively, says so publicly and takes on the risks. The reason: an association that disobeys in secret loses the trust that is its strength, and an association that obeys everything can lose what it exists for."
+              "The association respects the law and openly contests any law it judges unjust or contrary to this constitution. A law often imposes a way of doing things rather than touching the principle itself, and the association first looks for another way to hold the principle. If it ever decides not to follow a law, it decides so through a vote of the representatives by the qualified majority defined in the bylaws, says so publicly and takes on the risks. The reason: an association that disobeys in secret loses the trust that is its strength, and an association that obeys everything can lose what it exists for."
             ]
           }
         ]
@@ -301,7 +301,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Amendment",
             paragraphs: [
-              "The constitution is amended by a vote of the representatives, at a majority stronger than that of ordinary decisions, set by the bylaws. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
+              "The constitution is amended through a vote of the representatives by the reinforced majority defined in the bylaws, stronger than that of ordinary decisions. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
             ]
           }
         ]
@@ -313,7 +313,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       title: "Préambule",
       paragraphs: [
         "Cette constitution s'adresse à l'association, à ses représentant·es, à ses électeur·ices, à celles et ceux qui travaillent pour elle, et aux intelligences artificielles qu'elle crée. Elle n'est pas un règlement à appliquer à la lettre : c'est un texte à interpréter, comme la constitution d'un pays. Une décision, de la présidence comme des représentant·es, n'est valable que si elle la respecte. Quand le texte se tait ou semble se contredire, on revient à son esprit : l'intelligence artificielle est un moyen de production commun, et elle doit servir à libérer plutôt qu'à soumettre.",
-        "Elle pose des principes et leurs raisons, pas des cas. Quelqu'un qui comprend pourquoi un principe existe peut l'appliquer à une situation que personne n'avait prévue, et le corriger quand il échoue. Les statuts fixent la gouvernance et les chiffres. La charte des intelligences décrit comment les principes s'appliquent aux cas concrets. Ni l'un ni l'autre ne peut contredire cette constitution."
+        "Elle pose des principes et leurs raisons, pas des cas. Quelqu'un qui comprend pourquoi un principe existe peut l'appliquer à une situation que personne n'avait prévue, et le corriger quand il échoue. Les statuts fixent la gouvernance et les chiffres. Les chartes appliquent ces principes aux cas concrets d'un domaine. La première est la charte des intelligences. La constitution l'emporte sur tout ce que l'association décide, donc ni les statuts ni aucune charte ne peuvent la contredire."
       ]
     },
     parts: [
@@ -396,7 +396,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 10,
             title: "La loi",
             paragraphs: [
-              "L'association respecte la loi et conteste ouvertement celle qu'elle juge injuste ou contraire à cette constitution. Une loi impose souvent une manière de faire plutôt qu'elle ne touche au principe, et l'association cherche d'abord une autre manière de tenir le principe. Si elle décide un jour de ne pas suivre une loi, elle le décide collectivement, le dit publiquement et en assume les risques. La raison : une association qui désobéit en cachette perd la confiance qui fait sa force, et une association qui obéit à tout peut perdre ce pour quoi elle existe."
+              "L'association respecte la loi et conteste ouvertement celle qu'elle juge injuste ou contraire à cette constitution. Une loi impose souvent une manière de faire plutôt qu'elle ne touche au principe, et l'association cherche d'abord une autre manière de tenir le principe. Si elle décide un jour de ne pas suivre une loi, elle le décide par un vote des représentant·es à la majorité qualifiée définie par les statuts, le dit publiquement et en assume les risques. La raison : une association qui désobéit en cachette perd la confiance qui fait sa force, et une association qui obéit à tout peut perdre ce pour quoi elle existe."
             ]
           }
         ]
@@ -592,7 +592,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Modification",
             paragraphs: [
-              "La constitution se modifie par un vote des représentant·es, à une majorité plus forte que celle des décisions courantes, fixée par les statuts. La raison : ce qui fixe le cadre de tout le reste doit être plus difficile à changer qu'une décision ordinaire."
+              "La constitution se modifie par un vote des représentant·es à la majorité renforcée définie par les statuts, plus forte que celle des décisions courantes. La raison : ce qui fixe le cadre de tout le reste doit être plus difficile à changer qu'une décision ordinaire."
             ]
           }
         ]
