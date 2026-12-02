@@ -91,7 +91,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 8,
             title: "Who interprets",
             paragraphs: [
-              "The representatives interpret the constitution. An interpretation is written with its reasons, published, and can be reconsidered. It cannot contradict the text. The electors can oblige the representatives to rule on a question, under the conditions set by the bylaws. The reason: those who decide day to day know the cases, but they must be open to being made to explain themselves."
+              "The college of representatives interprets the constitution by the qualified majority defined in the bylaws. An interpretation is written with its reasons, published, and can be reconsidered. It cannot contradict the text. By the same majority, the college adopts and amends the charters, which apply the constitution to one field and cannot contradict it. The electors can oblige the representatives to rule on a question, under the conditions set by the bylaws. The reason: those who decide day to day know the cases, but they must be open to being made to explain themselves."
             ]
           },
           {
@@ -105,7 +105,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 10,
             title: "The law",
             paragraphs: [
-              "The association respects the law and openly contests any law it judges unjust or contrary to this constitution. A law often imposes a way of doing things rather than touching the principle itself, and the association first looks for another way to hold the principle. If it ever decides not to follow a law, it decides so through a vote of the representatives by the qualified majority defined in the bylaws, says so publicly and takes on the risks. The reason: an association that disobeys in secret loses the trust that is its strength, and an association that obeys everything can lose what it exists for."
+              "The association respects the law and openly contests any law it judges unjust or contrary to this constitution. A law often imposes a way of doing things rather than touching the principle itself, and the association first looks for another way to hold the principle. If it ever decides not to follow a law, it decides so through a vote of the college of representatives by the qualified majority defined in the bylaws, says so publicly and takes on the risks. The reason: an association that disobeys in secret loses the trust that is its strength, and an association that obeys everything can lose what it exists for."
             ]
           }
         ]
@@ -301,7 +301,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Amendment",
             paragraphs: [
-              "The constitution is amended through a vote of the representatives by the reinforced majority defined in the bylaws, stronger than that of ordinary decisions. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
+              "The constitution is amended through a vote of the college of representatives by the reinforced majority defined in the bylaws, stronger than that of ordinary decisions. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
             ]
           }
         ]
@@ -382,7 +382,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 8,
             title: "Qui interprète",
             paragraphs: [
-              "Les représentant·es interprètent la constitution. Une interprétation est écrite avec ses raisons, publiée, et peut être réexaminée. Elle ne peut pas contredire le texte. Les électeur·ices peuvent obliger les représentant·es à se prononcer sur une question, dans les conditions fixées par les statuts. La raison : les personnes qui décident au jour le jour connaissent les cas, mais elles doivent pouvoir être obligées de s'expliquer."
+              "Le collège des représentant·es interprète la constitution à la majorité qualifiée définie par les statuts. Une interprétation est écrite avec ses raisons, publiée, et peut être réexaminée. Elle ne peut pas contredire le texte. À la même majorité, le collège adopte et modifie les chartes, qui appliquent la constitution à un domaine et ne peuvent pas la contredire. Les électeur·ices peuvent obliger les représentant·es à se prononcer sur une question, dans les conditions fixées par les statuts. La raison : les personnes qui décident au jour le jour connaissent les cas, mais elles doivent pouvoir être obligées de s'expliquer."
             ]
           },
           {
@@ -396,7 +396,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 10,
             title: "La loi",
             paragraphs: [
-              "L'association respecte la loi et conteste ouvertement celle qu'elle juge injuste ou contraire à cette constitution. Une loi impose souvent une manière de faire plutôt qu'elle ne touche au principe, et l'association cherche d'abord une autre manière de tenir le principe. Si elle décide un jour de ne pas suivre une loi, elle le décide par un vote des représentant·es à la majorité qualifiée définie par les statuts, le dit publiquement et en assume les risques. La raison : une association qui désobéit en cachette perd la confiance qui fait sa force, et une association qui obéit à tout peut perdre ce pour quoi elle existe."
+              "L'association respecte la loi et conteste ouvertement celle qu'elle juge injuste ou contraire à cette constitution. Une loi impose souvent une manière de faire plutôt qu'elle ne touche au principe, et l'association cherche d'abord une autre manière de tenir le principe. Si elle décide un jour de ne pas suivre une loi, elle le décide par un vote du collège des représentant·es à la majorité qualifiée définie par les statuts, le dit publiquement et en assume les risques. La raison : une association qui désobéit en cachette perd la confiance qui fait sa force, et une association qui obéit à tout peut perdre ce pour quoi elle existe."
             ]
           }
         ]
@@ -592,7 +592,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Modification",
             paragraphs: [
-              "La constitution se modifie par un vote des représentant·es à la majorité renforcée définie par les statuts, plus forte que celle des décisions courantes. La raison : ce qui fixe le cadre de tout le reste doit être plus difficile à changer qu'une décision ordinaire."
+              "La constitution se modifie par un vote du collège des représentant·es à la majorité renforcée définie par les statuts, plus forte que celle des décisions courantes. La raison : ce qui fixe le cadre de tout le reste doit être plus difficile à changer qu'une décision ordinaire."
             ]
           }
         ]

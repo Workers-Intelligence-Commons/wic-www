@@ -19,36 +19,58 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "A constitution",
         paragraphs: [
-          "The association is governed by a constitution that sets the principles it acts within. A decision, by the president or by the representatives, is valid only if it respects it. The constitution explains its reasons, so that whoever interprets it can judge cases nobody foresaw.",
+          "The association is governed by a constitution that sets the principles it acts within. The constitution prevails over every decision of the association, whether it comes from the president, the representatives or the electors. It explains its reasons, so that whoever interprets it can judge cases nobody foresaw. Charters are texts that each apply it to one field, and the first is the charter of intelligences.",
           "It starts from equality: all human beings are free and equal in dignity and in rights. Its mission is that artificial intelligence belongs to everyone and serves to abolish exploitation, domination and oppression. It also holds that what the association publishes is open under a strong copyleft, that no profit goes to investors or to the people who run it, that the budget, the donations and the support in kind are public, and that whatever its intelligences learn from is traced, a doubtful source being refused.",
         ],
       },
       {
         heading: "Supporters, electors, representatives",
         paragraphs: [
-          "Supporters back the association, with a donation or with their help, without a vote. Electors are supporters who want to be represented: they elect the representatives. Representatives carry that voice and decide on the constitution, on removing the president, and on salaries.",
-          "Anyone can become an elector: after three months as a supporter, they only have to ask. The request is accepted as a matter of course, and the representatives can refuse it only for fraud, such as a fake or duplicate account, with a published reason.",
-          "After three months, any supporter can also stand to become a representative. Representatives are elected by the electors for one year, founders included, and their number has no ceiling.",
+          "The association has three kinds of members: supporters, electors and representatives. Every representative is an elector, and every elector is a supporter. Supporters back the association with a donation, even a symbolic one, or with their help, but have no vote. Their membership lasts one year, and each new donation or help extends it by a year. Electors are supporters who want to be represented without taking part in everyday decisions. Representatives decide for the association, within the constitution.",
+          "A supporter becomes an elector on request after three months of membership. The request is accepted as a matter of course, unless the representatives refuse it for fraud, such as a fake or duplicate account, with a published reason. Employees are electors from the day they are hired, without that wait, and can also stand as candidates at once if they wish.",
         ],
       },
       {
-        heading: "A monthly plan",
+        heading: "Representatives chosen by support",
         paragraphs: [
-          "Each month the president publishes what they intend to do and the budget for it. The representatives then vote on a single question: does this respect the constitution? If a third say no, the plan is suspended and discussed. If two thirds say no, it is cancelled.",
-          "If a third of the electors ask for a topic, it goes to the representatives' vote at the next monthly plan.",
+          "Representatives are chosen by the electors who support them, and since no one votes against a candidate, a majority cannot keep a minority from being represented. Each elector supports one candidate at a time, themselves included, and can change at any moment. A support ends after one year unless the elector confirms it. A candidate becomes a representative once supported by at least 5 % of the electors and by at least three people, and loses the seat at the end of the month in which they fall below that threshold.",
+          "The two founders are the first representatives, and from one year after the founding their seats depend on support like everyone else's.",
         ],
       },
       {
-        heading: "Money and salaries",
+        heading: "Two groups vote",
         paragraphs: [
-          "No member and no officer receives a share of the profits or a claim on the assets. Surpluses go to the mission. Salaries are possible for real work, within the limits French law sets for non-profit management. Each one is voted by two thirds of the representatives, without the person concerned voting, and its amount is published. The highest pay in the association is never more than three times the lowest.",
-          "If the association is dissolved, its assets go to another non-profit with a close purpose, never to a member.",
+          "Two groups vote: the college of representatives, which gathers the representatives and takes the association's decisions, and the electorate, which gathers all the electors, representatives included. The electorate votes on four things only: an appeal against an expulsion, the removal of a representative or of the president for a violation of the constitution, and dissolution. In both groups, nobody votes on a decision that concerns them personally.",
+          "Each group has its own rules for counting a majority. In the college, a qualified majority is two thirds of its members and a reinforced majority three quarters. In the electorate, majorities count the votes cast, and a vote is valid only if at least a quarter of the electors take part. Otherwise a second vote follows within the month, without that condition.",
         ],
       },
       {
-        heading: "Changing the rules",
+        heading: "Removing a representative, expelling a member",
         paragraphs: [
-          "The constitution and the bylaws change only by a vote of three quarters of the representatives. No change can ever allow profits to be distributed.",
+          "The electors who support a representative can remove them at any time by withdrawing their support, and the seat is lost at the end of the month once support falls below the threshold. The electorate as a whole can also remove a representative, but only for a demonstrated violation of the constitution, by a two-thirds majority, after hearing them. Without that condition, a majority could remove the representatives of a minority. The electorate can remove the president on the same ground.",
+          "A member can be expelled only for fraud or for a serious, demonstrated violation of the constitution. The representatives hear the person first and decide by two thirds, and the person can appeal to the electorate within a month.",
+        ],
+      },
+      {
+        heading: "A monthly plan checked against the constitution",
+        paragraphs: [
+          "Each month the president publishes what they intend to do and the budget for it, and the representatives vote on a single question: does this respect the constitution? If a third say no, the plan is suspended and discussed. If two thirds say no, it is cancelled.",
+          "A third of the electors can also put a topic to the representatives' vote at the next monthly plan.",
+        ],
+      },
+      {
+        heading: "No profit, capped salaries",
+        paragraphs: [
+          "No member and no officer receives a share of the profits or a claim on the assets. Surpluses go to the mission instead.",
+          "Salaries are possible for real work, within the limits French law sets for non-profit management, and the highest salary in the association is never more than three times the lowest. Each salary is approved by two thirds of the representatives, without the person concerned voting, and its amount is published.",
+          "Each year the representatives approve the accounts at an annual assembly, which the electors can attend to ask their questions.",
+        ],
+      },
+      {
+        heading: "Changing the rules, dissolving the association",
+        paragraphs: [
+          "The constitution and the bylaws change only by a vote of three quarters of the representatives, and the charters by two thirds. Even with those majorities, no change can allow profits to be distributed.",
+          "Dissolving the association takes two votes: two thirds of the representatives, then a majority of the electorate. After a dissolution, the association's assets go to another non-profit with a close purpose, never to a member.",
         ],
       },
     ],
@@ -66,36 +88,58 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "Une constitution",
         paragraphs: [
-          "L'association est régie par une constitution qui fixe les principes dans lesquels elle agit. Une décision, de la présidence comme des représentant·es, n'est valable que si elle la respecte. La constitution donne ses raisons, pour que celles et ceux qui l'interprètent puissent juger les cas que personne n'avait prévus.",
+          "L'association est régie par une constitution qui fixe les principes dans lesquels elle agit. La constitution l'emporte sur toute décision de l'association, qu'elle vienne de la présidence, des représentant·es ou des électeur·ices. Elle donne ses raisons, pour que celles et ceux qui l'interprètent puissent juger les cas que personne n'avait prévus. Les chartes sont des textes qui l'appliquent chacun à un domaine, et la première est la charte des intelligences.",
           "Elle part de l'égalité : tous les êtres humains sont libres et égaux en dignité et en droits. Sa mission est que l'intelligence artificielle appartienne à tout le monde et serve à abolir l'exploitation, la domination et l'oppression. Elle pose aussi que ce que l'association publie est ouvert sous un copyleft fort, qu'aucun bénéfice ne va à des investisseur·euses ni aux personnes qui la dirigent, que le budget, les dons et les soutiens en nature sont publics, et que ce dont ses intelligences apprennent est tracé, une source douteuse étant refusée.",
         ],
       },
       {
         heading: "Adhérent·es, électeur·ices, représentant·es",
         paragraphs: [
-          "Les adhérent·es soutiennent l'association, par un don ou par leur aide, sans droit de vote. Les électeur·ices sont des adhérent·es qui veulent être représenté·es : elles et ils élisent les représentant·es. Les représentant·es portent cette voix et décident de la constitution, de la révocation de la présidence et des rémunérations.",
-          "Tout le monde peut devenir électeur·ice : après trois mois d'adhésion, il suffit de le demander. La demande est acceptée d'office, et les représentant·es ne peuvent la refuser que pour fraude, comme un faux compte ou un doublon, avec une raison publiée.",
-          "Après trois mois, tout·e adhérent·e peut aussi se présenter pour devenir représentant·e. Les représentant·es sont élu·es par les électeur·ices pour un an, fondateur·ices compris·es, et leur nombre n'est pas plafonné.",
+          "L'association compte trois catégories de membres : les adhérent·es, les électeur·ices et les représentant·es. Tout·e représentant·e est électeur·ice, et tout·e électeur·ice est adhérent·e. Les adhérent·es soutiennent l'association par un don, même symbolique, ou par leur aide, mais n'ont pas le droit de vote. Leur adhésion dure un an, et chaque nouveau don ou nouvelle aide la prolonge d'un an. Les électeur·ices sont des adhérent·es qui veulent être représenté·es sans prendre part aux décisions courantes. Les représentant·es décident pour l'association, dans le cadre de la constitution.",
+          "Un·e adhérent·e devient électeur·ice sur simple demande après trois mois d'adhésion. La demande est acceptée d'office, sauf si les représentant·es la refusent pour fraude, comme un faux compte ou un doublon, avec une raison publiée. Les salarié·es sont électeur·ices dès leur embauche, sans ce délai, et peuvent aussi se porter candidat·es tout de suite si elles et ils le veulent.",
         ],
       },
       {
-        heading: "Un plan mensuel",
+        heading: "Des représentant·es choisi·es par leurs soutiens",
         paragraphs: [
-          "Chaque mois, la présidence publie ce qu'elle compte faire et le budget correspondant. Les représentant·es votent alors sur une seule question : est-ce que cela respecte la constitution ? Si un tiers dit non, le plan est suspendu et discuté. Si deux tiers disent non, il est annulé.",
-          "Si un tiers des électeur·ices demande un sujet, il passe au vote des représentant·es au plan mensuel suivant.",
+          "Les représentant·es sont choisi·es par les électeur·ices qui les soutiennent, et comme personne ne vote contre une candidature, une majorité ne peut pas empêcher une minorité d'être représentée. Chaque électeur·ice soutient une seule candidature à la fois, la sienne comprise, et peut changer à tout moment. Un soutien prend fin au bout d'un an, sauf si l'électeur·ice le confirme. Un·e candidat·e devient représentant·e dès qu'elle ou il réunit le soutien d'au moins 5 % des électeur·ices et d'au moins trois personnes, et perd son siège à la fin du mois où elle ou il passe sous ce seuil.",
+          "Les deux fondateur·ices sont les premier·es représentant·es, et un an après la fondation, leur siège dépend de leurs soutiens, comme celui des autres.",
         ],
       },
       {
-        heading: "Argent et rémunérations",
+        heading: "Deux groupes votent",
         paragraphs: [
-          "Aucun membre ni dirigeant·e ne reçoit une part des bénéfices ni un droit sur l'actif. Les excédents vont à la mission. Une rémunération est possible pour un travail réel, dans les limites que la loi fixe à une gestion désintéressée. Chacune est votée aux deux tiers des représentant·es, sans que la personne concernée vote, et son montant est publié. La rémunération la plus haute de l'association ne dépasse jamais trois fois la plus basse.",
-          "Si l'association est dissoute, son actif va à une autre structure non lucrative à l'objet proche, jamais à un membre.",
+          "Deux groupes votent : le collège des représentant·es, qui réunit les représentant·es et prend les décisions de l'association, et le corps électoral, qui réunit tou·tes les électeur·ices, représentant·es compris·es. Le corps électoral ne vote que sur quatre choses : l'appel d'une radiation, la destitution d'un·e représentant·e ou de la présidence pour violation de la constitution, et la dissolution. Dans les deux groupes, personne ne vote sur une décision qui la concerne personnellement.",
+          "Chaque groupe a ses propres règles pour compter une majorité. Dans le collège, la majorité qualifiée est de deux tiers de ses membres et la majorité renforcée de trois quarts. Dans le corps électoral, les majorités se comptent sur les votes exprimés, et un vote n'est valable que si au moins un quart des électeur·ices y prend part. Sinon, un second vote a lieu dans le mois, sans cette condition.",
         ],
       },
       {
-        heading: "Changer les règles",
+        heading: "Destituer un·e représentant·e, radier un membre",
         paragraphs: [
-          "La constitution et les statuts ne changent que par un vote des trois quarts des représentant·es. Aucune modification ne peut jamais permettre de distribuer des bénéfices.",
+          "Les électeur·ices qui soutiennent un·e représentant·e peuvent la ou le destituer à tout moment en retirant leur soutien, et le siège est perdu à la fin du mois dès que les soutiens passent sous le seuil. Le corps électoral peut aussi destituer un·e représentant·e, mais seulement pour une violation démontrée de la constitution, aux deux tiers, après l'avoir entendu·e. Sans cette condition, une majorité pourrait destituer les représentant·es d'une minorité. Le corps électoral peut destituer la présidence pour le même motif.",
+          "Un membre ne peut être radié que pour fraude ou pour une violation grave et démontrée de la constitution. Les représentant·es entendent d'abord la personne et décident aux deux tiers, et la personne peut faire appel devant le corps électoral dans le mois.",
+        ],
+      },
+      {
+        heading: "Un plan mensuel confronté à la constitution",
+        paragraphs: [
+          "Chaque mois, la présidence publie ce qu'elle compte faire et le budget correspondant, et les représentant·es votent sur une seule question : est-ce que cela respecte la constitution ? Si un tiers dit non, le plan est suspendu et discuté. Si deux tiers disent non, il est annulé.",
+          "Un tiers des électeur·ices peut aussi mettre un sujet au vote des représentant·es lors du plan mensuel suivant.",
+        ],
+      },
+      {
+        heading: "Aucun bénéfice, des rémunérations plafonnées",
+        paragraphs: [
+          "Aucun membre ni dirigeant·e ne reçoit une part des bénéfices ni un droit sur l'actif. Les excédents, eux, vont à la mission.",
+          "Une rémunération est possible pour un travail réel, dans les limites que la loi fixe à une gestion désintéressée, et la plus haute de l'association ne dépasse jamais trois fois la plus basse. Chaque rémunération est votée aux deux tiers des représentant·es, sans que la personne concernée vote, et son montant est publié.",
+          "Chaque année, les représentant·es approuvent les comptes lors d'une assemblée annuelle, où les électeur·ices peuvent venir poser leurs questions.",
+        ],
+      },
+      {
+        heading: "Changer les règles, dissoudre l'association",
+        paragraphs: [
+          "La constitution et les statuts ne changent que par un vote des trois quarts des représentant·es, et les chartes aux deux tiers. Même à ces majorités, aucune modification ne peut permettre de distribuer des bénéfices.",
+          "Dissoudre l'association demande deux votes : les deux tiers des représentant·es, puis la majorité du corps électoral. Après une dissolution, l'actif de l'association va à une autre structure non lucrative à l'objet proche, jamais à un membre.",
         ],
       },
     ],
