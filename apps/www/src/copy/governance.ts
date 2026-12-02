@@ -10,7 +10,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
     title: "Governance",
     description:
       "How Workers' Intelligence Commons will be governed: a French non-profit association under a constitution, with supporters, electors and representatives, a monthly public plan and no profit for anyone.",
-    lead: "Workers' Intelligence Commons will be a non-profit association under French law (loi 1901). Its statutes and its constitution are written as drafts. This page sums them up, and the constitution can be read in full.",
+    lead: "Workers' Intelligence Commons will be a non-profit association under French law (loi 1901). Its bylaws and its constitution are written as drafts. This page sums them up, and the constitution can be read in full.",
     constitutionLink: "Read the full constitution",
     statusTitle: "draft",
     status:
@@ -48,7 +48,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "Changing the rules",
         paragraphs: [
-          "The constitution and the statutes change only by a vote of three quarters of the representatives. No change can ever allow profits to be distributed.",
+          "The constitution and the bylaws change only by a vote of three quarters of the representatives. No change can ever allow profits to be distributed.",
         ],
       },
     ],

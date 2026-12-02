@@ -22,7 +22,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       title: "Preamble",
       paragraphs: [
         "This constitution is addressed to the association, to its representatives, to its electors, to the people who work for it, and to the artificial intelligences it creates. It is not a set of regulations to apply to the letter: it is a text to interpret, like a country's constitution. A decision, by the president or by the representatives, is valid only if it respects it. When the text is silent or seems to contradict itself, we return to its spirit: artificial intelligence is a common means of production, and it must serve to free people rather than to subdue them.",
-        "It sets out principles and their reasons, not cases. Someone who understands why a principle exists can apply it to a situation nobody foresaw, and correct it when it fails. The statutes set the governance and the figures. The charter of intelligences describes how the principles apply to concrete cases. Neither can contradict this constitution."
+        "It sets out principles and their reasons, not cases. Someone who understands why a principle exists can apply it to a situation nobody foresaw, and correct it when it fails. The bylaws set the governance and the figures. The charter of intelligences describes how the principles apply to concrete cases. Neither can contradict this constitution."
       ]
     },
     parts: [
@@ -91,7 +91,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 8,
             title: "Who interprets",
             paragraphs: [
-              "The representatives interpret the constitution. An interpretation is written with its reasons, published, and can be reconsidered. It cannot contradict the text. The electors can oblige the representatives to rule on a question, under the conditions set by the statutes. The reason: those who decide day to day know the cases, but they must be open to being made to explain themselves."
+              "The representatives interpret the constitution. An interpretation is written with its reasons, published, and can be reconsidered. It cannot contradict the text. The electors can oblige the representatives to rule on a question, under the conditions set by the bylaws. The reason: those who decide day to day know the cases, but they must be open to being made to explain themselves."
             ]
           },
           {
@@ -168,7 +168,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 17,
             title: "Pay",
             paragraphs: [
-              "The gap between the highest and the lowest pay in the association is limited. The statutes set that gap, and the amounts are published. The reason: an association that refuses enrichment cannot reproduce within itself the gaps it fights."
+              "The gap between the highest and the lowest pay in the association is limited. The bylaws set that gap, and the amounts are published. The reason: an association that refuses enrichment cannot reproduce within itself the gaps it fights."
             ]
           },
           {
@@ -301,7 +301,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Amendment",
             paragraphs: [
-              "The constitution is amended by a vote of the representatives, at a majority stronger than that of ordinary decisions, set by the statutes. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
+              "The constitution is amended by a vote of the representatives, at a majority stronger than that of ordinary decisions, set by the bylaws. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
             ]
           }
         ]

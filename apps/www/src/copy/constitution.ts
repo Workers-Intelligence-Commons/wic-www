@@ -16,7 +16,7 @@ export const constitution: Localized<{
     title: "Constitution",
     description:
       "The constitution of Workers' Intelligence Commons: the principles every decision of the association must respect, with their reasons. Equality, openness, money, limits, the association's intelligences, data and work.",
-    lead: "Every decision of the association, by the president or by the representatives, must respect this text. It sets out principles and their reasons rather than cases, so that whoever reads it can judge what it did not foresee. The statutes hold the governance and the figures, and the charter of intelligences holds the concrete cases.",
+    lead: "Every decision of the association, by the president or by the representatives, must respect this text. It sets out principles and their reasons rather than cases, so that whoever reads it can judge what it did not foresee. The bylaws hold the governance and the figures, and the charter of intelligences holds the concrete cases.",
     statusTitle: "draft",
     status:
       "This text is a draft. It still has to be checked against the law on associations and the legal rules it touches, and it will keep evolving, as a constitution does.",
