@@ -19,7 +19,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "A constitution",
         paragraphs: [
-          "The association is governed by a constitution that sets the principles it acts within. The constitution prevails over every decision of the association, whether it comes from the president, the representatives or the electors. It explains its reasons, so that whoever interprets it can judge cases nobody foresaw. Charters are texts that each apply it to one field, and the first is the charter of intelligences.",
+          "The association is governed by a constitution that sets the principles it acts within. The constitution prevails over every decision of the association, whether it comes from the president, the representatives or the electors. It explains its reasons, so that whoever interprets it can judge cases nobody foresaw. Charters are texts that each apply it to one field, and the first is the charter of intelligences. The constitution, however, takes its legal force from the bylaws, which are written to respect it. So if an article of the bylaws contradicts the constitution, the contradiction is a defect to fix by amending the bylaws, and the bylaws apply until then.",
           "It starts from equality: all human beings are free and equal in dignity and in rights. Its mission is that artificial intelligence belongs to everyone and serves to abolish exploitation, domination and oppression. It also holds that what the association publishes is open under a strong copyleft, that no profit goes to investors or to the people who run it, that the budget, the donations and the support in kind are public, and that whatever its intelligences learn from is traced, a doubtful source being refused.",
         ],
       },
@@ -34,21 +34,29 @@ export const governance: Localized<{ title: string; description: string; lead: s
         heading: "Revocable delegation",
         paragraphs: [
           "The association works by revocable delegation: each elector entrusts their voice to one person and can take it back at any moment. Representatives are chosen by the electors who support them, and since no one votes against a candidate, a majority cannot keep a minority from being represented. Each elector supports one candidate at a time, themselves included. A support ends after one year unless the elector confirms it. A candidate becomes a representative once supported by at least 5 % of the electors and by at least three people, and loses the seat at the end of the month in which they fall below that threshold.",
-          "The two founders are the first representatives, and from one year after the founding their seats depend on support like everyone else's.",
+          "The two founders are the first representatives, and from one year after the founding their seats depend on support like everyone else's. But as long as there are fewer than three representatives, none of them loses their seat for falling below the threshold.",
         ],
       },
       {
         heading: "Two groups vote",
         paragraphs: [
-          "Two groups vote: the college of representatives, which gathers the representatives and takes the association's decisions, and the electorate, which gathers all the electors, representatives included. The electorate votes on four things only: an appeal against an expulsion, the removal of a representative or of the president for a violation of the constitution, and dissolution. In both groups, nobody votes on a decision that concerns them personally.",
+          "Two groups vote: the college of representatives, which gathers the representatives and takes the association's decisions, and the electorate, which gathers all the electors, representatives included. The electorate votes only on an appeal against an expulsion, on the removal of a representative or of the president for a violation of the constitution, on confirming the president every three years and electing a new one when the presidency is vacant, and on dissolution. In both groups, nobody votes on a decision that concerns them personally.",
           "Each group has its own rules for counting a majority. In the college, a qualified majority is two thirds of its members and a reinforced majority three quarters. In the electorate, majorities count the votes cast, and a vote is valid only if at least a quarter of the electors take part. Otherwise a second vote follows within the month, without that condition.",
         ],
       },
       {
         heading: "Removing a representative, expelling a member",
         paragraphs: [
-          "The electors who support a representative can remove them at any time by withdrawing their support, and the seat is lost at the end of the month once support falls below the threshold. The electorate as a whole can also remove a representative, but only for a demonstrated violation of the constitution, by a two-thirds majority, after hearing them. Without that condition, a majority could remove the representatives of a minority. The electorate can remove the president on the same ground.",
+          "The electors who support a representative can remove them at any time by withdrawing their support, and the seat is lost at the end of the month once support falls below the threshold. The electorate as a whole can also remove a representative, but only for a demonstrated violation of the constitution, by a two-thirds majority, after hearing them. Without that condition, a majority could remove the representatives of a minority.",
           "A member can be expelled only for fraud or for a serious, demonstrated violation of the constitution. The representatives hear the person first and decide by two thirds, and the person can appeal to the electorate within a month.",
+        ],
+      },
+      {
+        heading: "A president who runs the association, confirmed every three years",
+        paragraphs: [
+          "The president runs the association day to day, which means representing it, signing its contracts, ordering its expenses and hiring its staff, within the constitution and the approved plan. The first president is named in the founding minutes.",
+          "The president's term has no fixed end, but every three years the electorate confirms the president by a simple majority, and the presidency becomes vacant if it does not. Once the presidency is vacant, the electorate has three months to elect a new president, and the treasurer acts as president until then.",
+          "The president can be removed only for a demonstrated violation of the constitution, by two thirds of the representatives or by the electorate. The same vote then elects their successor.",
         ],
       },
       {
@@ -88,7 +96,7 @@ export const governance: Localized<{ title: string; description: string; lead: s
       {
         heading: "Une constitution",
         paragraphs: [
-          "L'association est régie par une constitution qui fixe les principes dans lesquels elle agit. La constitution l'emporte sur toute décision de l'association, qu'elle vienne de la présidence, des représentant·es ou des électeur·ices. Elle donne ses raisons, pour que celles et ceux qui l'interprètent puissent juger les cas que personne n'avait prévus. Les chartes sont des textes qui l'appliquent chacun à un domaine, et la première est la charte des intelligences.",
+          "L'association est régie par une constitution qui fixe les principes dans lesquels elle agit. La constitution l'emporte sur toute décision de l'association, qu'elle vienne de la présidence, des représentant·es ou des électeur·ices. Elle donne ses raisons, pour que celles et ceux qui l'interprètent puissent juger les cas que personne n'avait prévus. Les chartes sont des textes qui l'appliquent chacun à un domaine, et la première est la charte des intelligences. La constitution tient pourtant sa force juridique des statuts, qui sont écrits pour la respecter. Si un article des statuts la contredit, la contradiction est donc un défaut à corriger en modifiant les statuts, et les statuts s'appliquent d'ici là.",
           "Elle part de l'égalité : tous les êtres humains sont libres et égaux en dignité et en droits. Sa mission est que l'intelligence artificielle appartienne à tout le monde et serve à abolir l'exploitation, la domination et l'oppression. Elle pose aussi que ce que l'association publie est ouvert sous un copyleft fort, qu'aucun bénéfice ne va à des investisseur·euses ni aux personnes qui la dirigent, que le budget, les dons et les soutiens en nature sont publics, et que ce dont ses intelligences apprennent est tracé, une source douteuse étant refusée.",
         ],
       },
@@ -103,21 +111,29 @@ export const governance: Localized<{ title: string; description: string; lead: s
         heading: "Une délégation révocable",
         paragraphs: [
           "L'association fonctionne par délégation révocable : chaque électeur·ice confie sa voix à une personne et peut la reprendre à tout moment. Les représentant·es sont choisi·es par les électeur·ices qui les soutiennent, et comme personne ne vote contre une candidature, une majorité ne peut pas empêcher une minorité d'être représentée. Chaque électeur·ice soutient une seule candidature à la fois, la sienne comprise. Un soutien prend fin au bout d'un an, sauf si l'électeur·ice le confirme. Un·e candidat·e devient représentant·e dès qu'elle ou il réunit le soutien d'au moins 5 % des électeur·ices et d'au moins trois personnes, et perd son siège à la fin du mois où elle ou il passe sous ce seuil.",
-          "Les deux fondateur·ices sont les premier·es représentant·es, et un an après la fondation, leur siège dépend de leurs soutiens, comme celui des autres.",
+          "Les deux fondateur·ices sont les premier·es représentant·es, et un an après la fondation, leur siège dépend de leurs soutiens, comme celui des autres. Mais tant qu'il y a moins de trois représentant·es, aucun·e ne perd son siège pour être passé·e sous le seuil.",
         ],
       },
       {
         heading: "Deux groupes votent",
         paragraphs: [
-          "Deux groupes votent : le collège des représentant·es, qui réunit les représentant·es et prend les décisions de l'association, et le corps électoral, qui réunit tou·tes les électeur·ices, représentant·es compris·es. Le corps électoral ne vote que sur quatre choses : l'appel d'une radiation, la destitution d'un·e représentant·e ou de la présidence pour violation de la constitution, et la dissolution. Dans les deux groupes, personne ne vote sur une décision qui la concerne personnellement.",
+          "Deux groupes votent : le collège des représentant·es, qui réunit les représentant·es et prend les décisions de l'association, et le corps électoral, qui réunit tou·tes les électeur·ices, représentant·es compris·es. Le corps électoral ne vote que sur l'appel d'une radiation, sur la destitution d'un·e représentant·e ou de la présidence pour violation de la constitution, sur la confirmation de la présidence tous les trois ans et l'élection d'une nouvelle présidence quand elle est vacante, et sur la dissolution. Dans les deux groupes, personne ne vote sur une décision qui la concerne personnellement.",
           "Chaque groupe a ses propres règles pour compter une majorité. Dans le collège, la majorité qualifiée est de deux tiers de ses membres et la majorité renforcée de trois quarts. Dans le corps électoral, les majorités se comptent sur les votes exprimés, et un vote n'est valable que si au moins un quart des électeur·ices y prend part. Sinon, un second vote a lieu dans le mois, sans cette condition.",
         ],
       },
       {
         heading: "Destituer un·e représentant·e, radier un membre",
         paragraphs: [
-          "Les électeur·ices qui soutiennent un·e représentant·e peuvent la ou le destituer à tout moment en retirant leur soutien, et le siège est perdu à la fin du mois dès que les soutiens passent sous le seuil. Le corps électoral peut aussi destituer un·e représentant·e, mais seulement pour une violation démontrée de la constitution, aux deux tiers, après l'avoir entendu·e. Sans cette condition, une majorité pourrait destituer les représentant·es d'une minorité. Le corps électoral peut destituer la présidence pour le même motif.",
+          "Les électeur·ices qui soutiennent un·e représentant·e peuvent la ou le destituer à tout moment en retirant leur soutien, et le siège est perdu à la fin du mois dès que les soutiens passent sous le seuil. Le corps électoral peut aussi destituer un·e représentant·e, mais seulement pour une violation démontrée de la constitution, aux deux tiers, après l'avoir entendu·e. Sans cette condition, une majorité pourrait destituer les représentant·es d'une minorité.",
           "Un membre ne peut être radié que pour fraude ou pour une violation grave et démontrée de la constitution. Les représentant·es entendent d'abord la personne et décident aux deux tiers, et la personne peut faire appel devant le corps électoral dans le mois.",
+        ],
+      },
+      {
+        heading: "Une présidence qui gère l'association, confirmée tous les trois ans",
+        paragraphs: [
+          "La présidence gère l'association au quotidien, c'est-à-dire qu'elle la représente, signe ses contrats, ordonne ses dépenses et recrute son personnel, dans le cadre de la constitution et du plan approuvé. La première présidence est désignée par le procès-verbal de fondation.",
+          "Le mandat de la présidence n'a pas de terme fixe, mais le corps électoral la confirme tous les trois ans à la majorité simple, et elle devient vacante s'il ne le fait pas. Une fois la présidence vacante, le corps électoral a trois mois pour élire la personne qui la reprend, et la personne qui assure la trésorerie en assure l'intérim d'ici là.",
+          "La présidence ne peut être destituée que pour une violation démontrée de la constitution, aux deux tiers des représentant·es ou par le corps électoral. Le même vote élit alors la personne qui lui succède.",
         ],
       },
       {
