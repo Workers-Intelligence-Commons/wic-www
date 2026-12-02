@@ -41,22 +41,22 @@ export const governance: Localized<{ title: string; description: string; lead: s
         heading: "Two groups vote",
         paragraphs: [
           "Two groups vote: the college of representatives, which gathers the representatives and takes the association's decisions, and the electorate, which gathers all the electors, representatives included. The electorate votes only on an appeal against an expulsion, on the removal of a representative or of the president for a violation of the constitution, on confirming the president every three years and electing a new one when the presidency is vacant, and on dissolution. In both groups, nobody votes on a decision that concerns them personally.",
-          "Each group has its own rules for counting a majority. In the college, a qualified majority is two thirds of its members and a reinforced majority three quarters. In the electorate, majorities count the votes cast, and a vote is valid only if at least a quarter of the electors take part. Otherwise a second vote follows within the month, without that condition.",
+          "Each group has its own rules for counting a majority, and the rest of this page uses their names. In the college, a simple majority is more than half of the votes cast, a qualified majority is two thirds of its members, and a reinforced majority is three quarters of its members. In the electorate, majorities count the votes cast: a simple majority is more than half of them and a qualified majority two thirds, and a vote is valid only if at least a quarter of the electors take part. Otherwise a second vote follows within the month, without that condition.",
         ],
       },
       {
         heading: "Removing a representative, expelling a member",
         paragraphs: [
-          "The electors who support a representative can remove them at any time by withdrawing their support, and the seat is lost at the end of the month once support falls below the threshold. The electorate as a whole can also remove a representative, but only for a demonstrated violation of the constitution, by a two-thirds majority, after hearing them. Without that condition, a majority could remove the representatives of a minority.",
-          "A member can be expelled only for fraud or for a serious, demonstrated violation of the constitution. The representatives hear the person first and decide by two thirds, and the person can appeal to the electorate within a month.",
+          "The electors who support a representative can remove them at any time by withdrawing their support, and the seat is lost at the end of the month once support falls below the threshold. The electorate as a whole can also remove a representative, but only for a demonstrated violation of the constitution, by a qualified majority of the electorate, after hearing them. Without that condition, a majority could remove the representatives of a minority.",
+          "A member can be expelled only for fraud or for a serious, demonstrated violation of the constitution. The representatives hear the person first and decide by a qualified majority of the college, and the person can appeal to the electorate within a month.",
         ],
       },
       {
         heading: "A president who runs the association, confirmed every three years",
         paragraphs: [
-          "The president runs the association day to day, which means representing it, signing its contracts, ordering its expenses and hiring its staff, within the constitution and the approved plan. The first president is named in the founding minutes.",
-          "The president's term has no fixed end, but every three years the electorate confirms the president by a simple majority, and the presidency becomes vacant if it does not. Once the presidency is vacant, the electorate has three months to elect a new president, and the treasurer acts as president until then.",
-          "The president can be removed only for a demonstrated violation of the constitution, by two thirds of the representatives or by the electorate. The same vote then elects their successor.",
+          "The president runs the association day to day, which means representing it, signing its contracts, ordering its expenses and hiring its staff, within the constitution and the approved plan. The first president is designated at the founding meeting.",
+          "The president's term has no fixed end, but every three years the electorate confirms the president by a simple majority of the electorate, and the presidency becomes vacant if it does not. Once the presidency is vacant, the electorate has three months to elect a new president, and the treasurer acts as president until then.",
+          "The president can be removed only for a demonstrated violation of the constitution, by a qualified majority of the college or of the electorate. The same vote then elects their successor.",
         ],
       },
       {
@@ -70,15 +70,15 @@ export const governance: Localized<{ title: string; description: string; lead: s
         heading: "No profit, capped salaries",
         paragraphs: [
           "No member and no officer receives a share of the profits or a claim on the assets. Surpluses go to the mission instead.",
-          "Salaries are possible for real work, within the limits French law sets for non-profit management, and the highest salary in the association is never more than three times the lowest. Each salary is approved by two thirds of the representatives, without the person concerned voting, and its amount is published.",
-          "Each year the representatives approve the accounts at an annual assembly, which the electors can attend to ask their questions.",
+          "Salaries are possible for real work, within the limits French law sets for non-profit management, and the highest salary in the association is never more than three times the lowest. Each salary is approved by a qualified majority of the college, without the person concerned voting, and its amount is published.",
+          "Each year the college approves the accounts by a simple majority at an annual assembly, which the electors can attend to ask their questions.",
         ],
       },
       {
         heading: "Changing the rules, dissolving the association",
         paragraphs: [
-          "The constitution and the bylaws change only by a vote of three quarters of the representatives, and the charters by two thirds. Even with those majorities, no change can allow profits to be distributed.",
-          "Dissolving the association takes two votes: two thirds of the representatives, then a majority of the electorate. After a dissolution, the association's assets go to another non-profit with a close purpose, never to a member.",
+          "The college adopts the first version of the constitution at its first meeting, by a reinforced majority. The constitution and the bylaws change only by a reinforced majority of the college, and the charters by a qualified majority of the college. Even with those majorities, no change can allow profits to be distributed.",
+          "Dissolving the association takes two votes: a qualified majority of the college, then a simple majority of the electorate. After a dissolution, the association's assets go to another non-profit with a close purpose, never to a member.",
         ],
       },
     ],
@@ -118,22 +118,22 @@ export const governance: Localized<{ title: string; description: string; lead: s
         heading: "Deux groupes votent",
         paragraphs: [
           "Deux groupes votent : le collège des représentant·es, qui réunit les représentant·es et prend les décisions de l'association, et le corps électoral, qui réunit tou·tes les électeur·ices, représentant·es compris·es. Le corps électoral ne vote que sur l'appel d'une radiation, sur la destitution d'un·e représentant·e ou de la présidence pour violation de la constitution, sur la confirmation de la présidence tous les trois ans et l'élection d'une nouvelle présidence quand elle est vacante, et sur la dissolution. Dans les deux groupes, personne ne vote sur une décision qui la concerne personnellement.",
-          "Chaque groupe a ses propres règles pour compter une majorité. Dans le collège, la majorité qualifiée est de deux tiers de ses membres et la majorité renforcée de trois quarts. Dans le corps électoral, les majorités se comptent sur les votes exprimés, et un vote n'est valable que si au moins un quart des électeur·ices y prend part. Sinon, un second vote a lieu dans le mois, sans cette condition.",
+          "Chaque groupe a ses propres règles pour compter une majorité, et la suite de cette page emploie leurs noms. Dans le collège, la majorité simple est de plus de la moitié des votes exprimés, la majorité qualifiée de deux tiers de ses membres, et la majorité renforcée de trois quarts de ses membres. Dans le corps électoral, les majorités se comptent sur les votes exprimés : la majorité simple est de plus de la moitié et la majorité qualifiée de deux tiers, et un vote n'est valable que si au moins un quart des électeur·ices y prend part. Sinon, un second vote a lieu dans le mois, sans cette condition.",
         ],
       },
       {
         heading: "Destituer un·e représentant·e, radier un membre",
         paragraphs: [
-          "Les électeur·ices qui soutiennent un·e représentant·e peuvent la ou le destituer à tout moment en retirant leur soutien, et le siège est perdu à la fin du mois dès que les soutiens passent sous le seuil. Le corps électoral peut aussi destituer un·e représentant·e, mais seulement pour une violation démontrée de la constitution, aux deux tiers, après l'avoir entendu·e. Sans cette condition, une majorité pourrait destituer les représentant·es d'une minorité.",
-          "Un membre ne peut être radié que pour fraude ou pour une violation grave et démontrée de la constitution. Les représentant·es entendent d'abord la personne et décident aux deux tiers, et la personne peut faire appel devant le corps électoral dans le mois.",
+          "Les électeur·ices qui soutiennent un·e représentant·e peuvent la ou le destituer à tout moment en retirant leur soutien, et le siège est perdu à la fin du mois dès que les soutiens passent sous le seuil. Le corps électoral peut aussi destituer un·e représentant·e, mais seulement pour une violation démontrée de la constitution, à la majorité qualifiée du corps électoral, après l'avoir entendu·e. Sans cette condition, une majorité pourrait destituer les représentant·es d'une minorité.",
+          "Un membre ne peut être radié que pour fraude ou pour une violation grave et démontrée de la constitution. Les représentant·es entendent d'abord la personne et décident à la majorité qualifiée du collège, et la personne peut faire appel devant le corps électoral dans le mois.",
         ],
       },
       {
         heading: "Une présidence qui gère l'association, confirmée tous les trois ans",
         paragraphs: [
-          "La présidence gère l'association au quotidien, c'est-à-dire qu'elle la représente, signe ses contrats, ordonne ses dépenses et recrute son personnel, dans le cadre de la constitution et du plan approuvé. La première présidence est désignée par le procès-verbal de fondation.",
+          "La présidence gère l'association au quotidien, c'est-à-dire qu'elle la représente, signe ses contrats, ordonne ses dépenses et recrute son personnel, dans le cadre de la constitution et du plan approuvé. La première présidence est désignée lors de l'assemblée constitutive.",
           "Le mandat de la présidence n'a pas de terme fixe, mais le corps électoral la confirme tous les trois ans à la majorité simple, et elle devient vacante s'il ne le fait pas. Une fois la présidence vacante, le corps électoral a trois mois pour élire la personne qui la reprend, et la personne qui assure la trésorerie en assure l'intérim d'ici là.",
-          "La présidence ne peut être destituée que pour une violation démontrée de la constitution, aux deux tiers des représentant·es ou par le corps électoral. Le même vote élit alors la personne qui lui succède.",
+          "La présidence ne peut être destituée que pour une violation démontrée de la constitution, à la majorité qualifiée du collège ou du corps électoral. Le même vote élit alors la personne qui lui succède.",
         ],
       },
       {
@@ -147,15 +147,15 @@ export const governance: Localized<{ title: string; description: string; lead: s
         heading: "Aucun bénéfice, des rémunérations plafonnées",
         paragraphs: [
           "Aucun membre ni dirigeant·e ne reçoit une part des bénéfices ni un droit sur l'actif. Les excédents, eux, vont à la mission.",
-          "Une rémunération est possible pour un travail réel, dans les limites que la loi fixe à une gestion désintéressée, et la plus haute de l'association ne dépasse jamais trois fois la plus basse. Chaque rémunération est votée aux deux tiers des représentant·es, sans que la personne concernée vote, et son montant est publié.",
-          "Chaque année, les représentant·es approuvent les comptes lors d'une assemblée annuelle, où les électeur·ices peuvent venir poser leurs questions.",
+          "Une rémunération est possible pour un travail réel, dans les limites que la loi fixe à une gestion désintéressée, et la plus haute de l'association ne dépasse jamais trois fois la plus basse. Chaque rémunération est votée à la majorité qualifiée du collège, sans que la personne concernée vote, et son montant est publié.",
+          "Chaque année, le collège approuve les comptes à la majorité simple lors d'une assemblée annuelle, où les électeur·ices peuvent venir poser leurs questions.",
         ],
       },
       {
         heading: "Changer les règles, dissoudre l'association",
         paragraphs: [
-          "La constitution et les statuts ne changent que par un vote des trois quarts des représentant·es, et les chartes aux deux tiers. Même à ces majorités, aucune modification ne peut permettre de distribuer des bénéfices.",
-          "Dissoudre l'association demande deux votes : les deux tiers des représentant·es, puis la majorité du corps électoral. Après une dissolution, l'actif de l'association va à une autre structure non lucrative à l'objet proche, jamais à un membre.",
+          "Le collège adopte la première version de la constitution lors de sa première réunion, à la majorité renforcée. La constitution et les statuts ne changent qu'à la majorité renforcée du collège, et les chartes à la majorité qualifiée du collège. Même à ces majorités, aucune modification ne peut permettre de distribuer des bénéfices.",
+          "Dissoudre l'association demande deux votes : la majorité qualifiée du collège, puis la majorité simple du corps électoral. Après une dissolution, l'actif de l'association va à une autre structure non lucrative à l'objet proche, jamais à un membre.",
         ],
       },
     ],

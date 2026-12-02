@@ -301,7 +301,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Amendment",
             paragraphs: [
-              "The constitution is amended through a vote of the college of representatives by the reinforced majority defined in the bylaws, stronger than that of ordinary decisions. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
+              "The constitution is amended under the rules set by the bylaws (article 9), which require a stronger majority than that of ordinary decisions. The reason: what sets the frame for everything else must be harder to change than an ordinary decision."
             ]
           }
         ]
@@ -592,7 +592,7 @@ export const constitutionText: Localized<ConstitutionText> = {
             n: 31,
             title: "Modification",
             paragraphs: [
-              "La constitution se modifie par un vote du collège des représentant·es à la majorité renforcée définie par les statuts, plus forte que celle des décisions courantes. La raison : ce qui fixe le cadre de tout le reste doit être plus difficile à changer qu'une décision ordinaire."
+              "La constitution se modifie selon les règles que fixent les statuts (article 9), qui exigent une majorité plus forte que celle des décisions courantes. La raison : ce qui fixe le cadre de tout le reste doit être plus difficile à changer qu'une décision ordinaire."
             ]
           }
         ]
