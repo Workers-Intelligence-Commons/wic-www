@@ -9,7 +9,8 @@
     "preview": "wrangler dev",
     "check": "astro check",
     "test": "bun test worker test",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "measure": "bun test/browser/check.ts"
   },
   "dependencies": {
     "@astrojs/react": "7.1.9",
@@ -26,6 +27,8 @@
     "@types/bun": "^1.4.4",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@workers-intelligence-commons/checks": "workspace:*",
+    "playwright-core": "1.65.2",
     "typescript": "^6.0.3",
     "wrangler": "4.166.0"
   }

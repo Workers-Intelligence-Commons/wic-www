@@ -4,7 +4,18 @@ export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
 /** Text in every locale; the type makes a missing translation a type error. */
-export type Localized<T> = Record<Locale, T>;
+/** A value written as read-only all the way down, as a copy object declared `as const` is. */
+type Frozen<T> = T extends string | number | boolean | null | undefined
+  ? T
+  : T extends readonly (infer U)[]
+    ? readonly Frozen<U>[]
+    : { readonly [K in keyof T]: Frozen<T[K]> };
+
+/**
+ * A value in every locale. Copy is declared `as const satisfies Localized<...>`, so that each text
+ * keeps its words and the design system's components can check their rules on them.
+ */
+export type Localized<T> = Readonly<Record<Locale, Frozen<T>>>;
 
 export const localeNames: Localized<string> = { en: "English", fr: "Français" };
 /** BCP 47 tags for <html lang>, hreflang and og:locale. */

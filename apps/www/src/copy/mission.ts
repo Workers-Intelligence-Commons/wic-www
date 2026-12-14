@@ -6,7 +6,7 @@ export interface Principle {
   paragraphs: string[];
 }
 
-export const mission: Localized<{ title: string; description: string; lead: string; principles: Principle[]; critiques: { body: string; link: string } }> = {
+export const mission = {
   en: {
     title: "Mission",
     description:
@@ -63,7 +63,7 @@ export const mission: Localized<{ title: string; description: string; lead: stri
     ],
     critiques: {
       body: "Most criticism of artificial intelligence is right, and the association takes it seriously.",
-      link: "The criticism, one point at a time",
+      link: "Read the criticism",
     },
   },
   fr: {
@@ -122,7 +122,7 @@ export const mission: Localized<{ title: string; description: string; lead: stri
     ],
     critiques: {
       body: "La plupart des critiques adressées à l'intelligence artificielle sont justes, et l'association les prend au sérieux.",
-      link: "Les critiques, une par une",
+      link: "Lire les critiques",
     },
   },
-};
+} as const satisfies Localized<{ title: string; description: string; lead: string; principles: Principle[]; critiques: { body: string; link: string } }>;

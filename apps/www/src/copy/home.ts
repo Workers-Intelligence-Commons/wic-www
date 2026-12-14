@@ -1,17 +1,6 @@
 import type { Localized } from "../i18n/locales.ts";
 
-export const home: Localized<{
-  title: string;
-  description: string;
-  kicker: string;
-  slogan: string;
-  lead: string;
-  status: string;
-  projects: { heading: string; items: { title: string; body: string; anchor: string }[]; link: string };
-  critiques: { heading: string; body: string; link: string };
-  help: { heading: string; body: string; support: string; contribute: string };
-  news: { heading: string; all: string };
-}> = {
+export const home = {
   en: {
     title: "intelligence as a means of production, in common",
     description:
@@ -33,7 +22,7 @@ export const home: Localized<{
     critiques: {
       heading: "Criticism of AI",
       body: "Most criticism of artificial intelligence is right: stolen work, hidden labour, concentration of power, ecology, jobs, surveillance. The association answers it one point at a time, including what it does not solve.",
-      link: "Read the criticism and the answers",
+      link: "Read the criticism",
     },
     help: {
       heading: "Compute, work, and later money",
@@ -64,7 +53,7 @@ export const home: Localized<{
     critiques: {
       heading: "Les critiques de l'IA",
       body: "La plupart des critiques adressées à l'intelligence artificielle sont justes : vol des œuvres, travail caché, concentration du pouvoir, écologie, emploi, surveillance. L'association y répond point par point, y compris sur ce qu'elle ne résout pas.",
-      link: "Lire les critiques et les réponses",
+      link: "Lire les critiques",
     },
     help: {
       heading: "Du calcul, du travail, et plus tard de l'argent",
@@ -74,4 +63,15 @@ export const home: Localized<{
     },
     news: { heading: "Actualités", all: "Toutes les actualités" },
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  kicker: string;
+  slogan: string;
+  lead: string;
+  status: string;
+  projects: { heading: string; items: { title: string; body: string; anchor: string }[]; link: string };
+  critiques: { heading: string; body: string; link: string };
+  help: { heading: string; body: string; support: string; contribute: string };
+  news: { heading: string; all: string };
+}>;

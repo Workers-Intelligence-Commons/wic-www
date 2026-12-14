@@ -140,3 +140,13 @@ main > section, .section { margin-top: var(--space-12); }
   .charter-body > section { margin-top: 96px; }
   .charter-body > section:first-child { margin-top: 0; }
 }
+
+/* Every click target is at least 44 by 44px (design system README, Focus and states). */
+.brand, .site-header nav > ul > li > a, .nav-menu summary, .lang-menu summary, .lang-menu li a, .nav-menu li a, .site-footer li a { display: flex; align-items: center; min-height: 44px; }
+.site-header ul, .site-footer ul { row-gap: 0; }
+.lang-menu summary { padding: 0 var(--space-2); }
+.lang-menu li a, .nav-menu li a { padding: 0 var(--space-4); }
+.article-n { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.site-header nav > ul > li > a, .site-footer li a { min-width: 44px; }
+.ledger td > a:only-child, .order li > a { display: inline-flex; align-items: center; min-height: 44px; }
+main p > a:only-child, .posts h2 a, .posts h3 a { display: inline-flex; align-items: center; min-height: 44px; }

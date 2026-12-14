@@ -1,6 +1,5 @@
 ---
-import { ButtonLink, Notice, SectionHeading, Sheet } from "@workers-intelligence-commons/components";
-import SloganText from "../../components/SloganText.tsx";
+import { ButtonLink, Notice, SectionHeading, Sheet, Slogan } from "@workers-intelligence-commons/components";
 import Base from "../../layouts/Base.astro";
 import { ui } from "../../copy/ui.ts";
 import type { Locale } from "../../i18n/locales.ts";
@@ -13,7 +12,7 @@ const { locale } = Astro.props as { locale: Locale };
 const t = support[locale];
 ---
 <Base locale={locale} page="support" title={t.title} description={t.description}>
-  <SloganText kicker={t.kicker} text={t.slogan} />
+  <Slogan kicker={t.kicker} text={t.slogan} />
   <div class="opening">
     <p class="lead">{t.lead}</p>
     <div class="notice-row"><Notice title={ui[locale].honestStatus}>{t.status}</Notice></div>
@@ -39,8 +38,8 @@ const t = support[locale];
       <Sheet title={t.ways.work.title}>
         {t.ways.work.paragraphs.map((text) => <p>{text}</p>)}
         <div class="actions">
-          <ButtonLink variant="primary" href={site.github}>{t.ways.work.primary}</ButtonLink>
-          <ButtonLink variant="quiet" href={pathFor(locale, "contributors")}>{t.ways.work.secondary}</ButtonLink>
+          <ButtonLink variant="primary" href={site.github} label={t.ways.work.primary} />
+          <ButtonLink variant="quiet" href={pathFor(locale, "contributors")} label={t.ways.work.secondary} />
         </div>
       </Sheet>
     </div>
@@ -66,6 +65,6 @@ const t = support[locale];
   <section>
     <SectionHeading>{t.books.heading}</SectionHeading>
     <p>{t.books.body}</p>
-    <div class="actions"><ButtonLink variant="quiet" href={pathFor(locale, "transparency")}>{t.books.link}</ButtonLink></div>
+    <div class="actions"><ButtonLink variant="quiet" href={pathFor(locale, "transparency")} label={t.books.link} /></div>
   </section>
 </Base>

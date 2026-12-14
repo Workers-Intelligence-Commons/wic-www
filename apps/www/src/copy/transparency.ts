@@ -1,14 +1,6 @@
 import type { Localized } from "../i18n/locales.ts";
 
-export const transparency: Localized<{
-  title: string;
-  description: string;
-  lead: string;
-  status: string;
-  money: { heading: string; rows: { label: string; value: string }[] };
-  inKind: { kicker: string; heading: string; body: string; empty: string; columns: { date: string; giver: string; what: string; use: string }; anonymous: string };
-  promises: { kicker: string; heading: string; items: string[] };
-}> = {
+export const transparency = {
   en: {
     title: "Transparency",
     description:
@@ -75,4 +67,12 @@ export const transparency: Localized<{
       ],
     },
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  lead: string;
+  status: string;
+  money: { heading: string; rows: { label: string; value: string }[] };
+  inKind: { kicker: string; heading: string; body: string; empty: string; columns: { date: string; giver: string; what: string; use: string }; anonymous: string };
+  promises: { kicker: string; heading: string; items: string[] };
+}>;

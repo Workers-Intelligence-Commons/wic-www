@@ -11,7 +11,7 @@ export interface Project {
   link: string;
 }
 
-export const projects: Localized<{ title: string; description: string; lead: string; stats: { label: string; items: { value: string; label: string }[] }; items: Project[] }> = {
+export const projects = {
   en: {
     title: "Projects",
     description:
@@ -98,7 +98,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
           { label: "état", value: "aucun checkpoint publié pour l'instant" },
         ],
         repository: site.repositories.wpt,
-        link: "Ouvrir le dépôt de WPT",
+        link: "Ouvrir le dépôt WPT",
       },
       {
         id: "wica",
@@ -113,7 +113,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
           { label: "état", value: "en développement" },
         ],
         repository: site.repositories.wica,
-        link: "Ouvrir le dépôt de Wica",
+        link: "Ouvrir le dépôt Wica",
       },
       {
         id: "design-system",
@@ -130,4 +130,4 @@ export const projects: Localized<{ title: string; description: string; lead: str
       },
     ],
   },
-};
+} as const satisfies Localized<{ title: string; description: string; lead: string; stats: { label: string; items: { value: string; label: string }[] }; items: Project[] }>;

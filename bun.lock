@@ -22,6 +22,8 @@
         "@types/bun": "^1.4.4",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
+        "@workers-intelligence-commons/checks": "workspace:*",
+        "playwright-core": "1.65.2",
         "typescript": "^6.0.3",
         "wrangler": "4.166.0",
       },
@@ -41,6 +43,10 @@
         "@types/bun": "^1.4.4",
         "typescript": "^7.0.2",
       },
+    },
+    "vendor/wic-design-system/packages/checks": {
+      "name": "@workers-intelligence-commons/checks",
+      "version": "0.0.0",
     },
     "vendor/wic-design-system/packages/components": {
       "name": "@workers-intelligence-commons/components",
@@ -464,6 +470,8 @@
 
     "@workers-intelligence-commons/brand": ["@workers-intelligence-commons/brand@workspace:vendor/wic-design-system/packages/brand"],
 
+    "@workers-intelligence-commons/checks": ["@workers-intelligence-commons/checks@workspace:vendor/wic-design-system/packages/checks"],
+
     "@workers-intelligence-commons/components": ["@workers-intelligence-commons/components@workspace:vendor/wic-design-system/packages/components"],
 
     "@workers-intelligence-commons/tokens": ["@workers-intelligence-commons/tokens@workspace:vendor/wic-design-system/packages/tokens"],
@@ -795,6 +803,8 @@
     "picocolors": ["picocolors@1.1.1", "", {}, "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="],
 
     "picomatch": ["picomatch@4.0.7", "", {}, "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA=="],
+
+    "playwright-core": ["playwright-core@1.65.2", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA=="],
 
     "postcss": ["postcss@8.5.33", "", { "dependencies": { "nanoid": "^3.3.20", "picocolors": "^1.1.1", "source-map-js": "^1.2.2" } }, "sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ=="],
 

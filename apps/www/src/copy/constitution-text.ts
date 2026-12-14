@@ -16,7 +16,7 @@ export interface ConstitutionText {
   parts: Part[];
 }
 
-export const constitutionText: Localized<ConstitutionText> = {
+export const constitutionText = {
   en: {
     preamble: {
       title: "Preamble",
@@ -28,7 +28,7 @@ export const constitutionText: Localized<ConstitutionText> = {
     parts: [
       {
         id: "principles",
-        label: "Title I",
+        label: "title I",
         title: "Principles",
         articles: [
           {
@@ -77,7 +77,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "interpretation",
-        label: "Title II",
+        label: "title II",
         title: "Order of principles and interpretation",
         articles: [
           {
@@ -112,7 +112,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "openness",
-        label: "Title III",
+        label: "title III",
         title: "Openness and licences",
         articles: [
           {
@@ -147,7 +147,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "money",
-        label: "Title IV",
+        label: "title IV",
         title: "Money and transparency",
         articles: [
           {
@@ -189,7 +189,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "limits",
-        label: "Title V",
+        label: "title V",
         title: "Limits",
         articles: [
           {
@@ -224,7 +224,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "intelligences",
-        label: "Title VI",
+        label: "title VI",
         title: "The association's intelligences",
         articles: [
           {
@@ -266,7 +266,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "data",
-        label: "Title VII",
+        label: "title VII",
         title: "What people confide",
         articles: [
           {
@@ -280,7 +280,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "work",
-        label: "Title VIII",
+        label: "title VIII",
         title: "Work",
         articles: [
           {
@@ -294,7 +294,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "revision",
-        label: "Title IX",
+        label: "title IX",
         title: "Amendment",
         articles: [
           {
@@ -319,7 +319,7 @@ export const constitutionText: Localized<ConstitutionText> = {
     parts: [
       {
         id: "principles",
-        label: "Titre I",
+        label: "titre I",
         title: "Principes",
         articles: [
           {
@@ -368,7 +368,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "interpretation",
-        label: "Titre II",
+        label: "titre II",
         title: "Ordre des principes et interprétation",
         articles: [
           {
@@ -403,7 +403,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "openness",
-        label: "Titre III",
+        label: "titre III",
         title: "Ouverture et licences",
         articles: [
           {
@@ -438,7 +438,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "money",
-        label: "Titre IV",
+        label: "titre IV",
         title: "Argent et transparence",
         articles: [
           {
@@ -480,7 +480,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "limits",
-        label: "Titre V",
+        label: "titre V",
         title: "Limites",
         articles: [
           {
@@ -515,7 +515,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "intelligences",
-        label: "Titre VI",
+        label: "titre VI",
         title: "Les intelligences de l'association",
         articles: [
           {
@@ -557,7 +557,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "data",
-        label: "Titre VII",
+        label: "titre VII",
         title: "Ce que les personnes confient",
         articles: [
           {
@@ -571,7 +571,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "work",
-        label: "Titre VIII",
+        label: "titre VIII",
         title: "Le travail",
         articles: [
           {
@@ -585,7 +585,7 @@ export const constitutionText: Localized<ConstitutionText> = {
       },
       {
         id: "revision",
-        label: "Titre IX",
+        label: "titre IX",
         title: "Révision",
         articles: [
           {
@@ -599,4 +599,4 @@ export const constitutionText: Localized<ConstitutionText> = {
       }
     ]
   }
-};
+} as const satisfies Localized<ConstitutionText>;

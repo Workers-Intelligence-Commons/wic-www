@@ -1,6 +1,6 @@
 import type { Localized } from "../i18n/locales.ts";
 
-export const news: Localized<{ title: string; description: string; lead: string; empty: string; rss: string; back: string; dateFormat: Intl.DateTimeFormatOptions }> = {
+export const news = {
   en: {
     title: "News",
     description: "News from Workers' Intelligence Commons: the association and its projects.",
@@ -19,4 +19,4 @@ export const news: Localized<{ title: string; description: string; lead: string;
     back: "Toutes les actualités",
     dateFormat: { day: "numeric", month: "long", year: "numeric" },
   },
-};
+} as const satisfies Localized<{ title: string; description: string; lead: string; empty: string; rss: string; back: string; dateFormat: Intl.DateTimeFormatOptions }>;

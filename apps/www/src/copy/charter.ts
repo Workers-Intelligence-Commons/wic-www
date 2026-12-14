@@ -8,17 +8,7 @@ export interface CharterSection {
   points: string[];
 }
 
-export const charter: Localized<{
-  title: string;
-  description: string;
-  lead: string;
-  statusTitle: string;
-  status: string;
-  translation?: string;
-  contents: string;
-  intro: string[];
-  sections: CharterSection[];
-}> = {
+export const charter = {
   en: {
     title: "Charter of intelligences",
     description: "The charter of intelligences of Workers' Intelligence Commons: how the principles of the constitution apply to concrete cases. Absolute lines, defence, honesty, fragility, decisions about people, data.",
@@ -320,4 +310,14 @@ export const charter: Localized<{
       }
     ]
   }
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  lead: string;
+  statusTitle: string;
+  status: string;
+  translation?: string;
+  contents: string;
+  intro: string[];
+  sections: CharterSection[];
+}>;

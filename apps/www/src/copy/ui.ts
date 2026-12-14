@@ -9,23 +9,10 @@ export interface NavItem {
 /** A menu in the header that opens on a list of pages. */
 export interface NavGroup {
   label: string;
-  items: NavItem[];
+  items: readonly NavItem[];
 }
 
-export const ui: Localized<{
-  skip: string;
-  /** Label of the notice that states the honest status of the project. */
-  honestStatus: string;
-  navLabel: string;
-  home: string;
-  nav: (NavItem | NavGroup)[];
-  /** Label of the language menu. */
-  language: string;
-  footerNav: NavItem[];
-  footerNote: string;
-  repository: string;
-  notFound: { title: string; description: string; heading: string; body: string; back: string };
-}> = {
+export const ui = {
   en: {
     skip: "Skip to content",
     honestStatus: "honest status",
@@ -64,9 +51,9 @@ export const ui: Localized<{
     notFound: {
       title: "Page not found",
       description: "This page does not exist on the Workers' Intelligence Commons site.",
-      heading: "This page does not exist",
+      heading: "No such page",
       body: "The address may be mistyped, or the page may have moved.",
-      back: "Back to the home page",
+      back: "Open the home page",
     },
   },
   fr: {
@@ -112,4 +99,17 @@ export const ui: Localized<{
       back: "Retour à l'accueil",
     },
   },
-};
+} as const satisfies Localized<{
+  skip: string;
+  /** Label of the notice that states the honest status of the project. */
+  honestStatus: string;
+  navLabel: string;
+  home: string;
+  nav: (NavItem | NavGroup)[];
+  /** Label of the language menu. */
+  language: string;
+  footerNav: NavItem[];
+  footerNote: string;
+  repository: string;
+  notFound: { title: string; description: string; heading: string; body: string; back: string };
+}>;

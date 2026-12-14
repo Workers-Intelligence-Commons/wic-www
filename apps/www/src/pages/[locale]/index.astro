@@ -1,6 +1,5 @@
 ---
-import { ButtonLink, Notice, SectionHeading, Sheet } from "@workers-intelligence-commons/components";
-import SloganText from "../../components/SloganText.tsx";
+import { ButtonLink, Notice, SectionHeading, Sheet, Slogan } from "@workers-intelligence-commons/components";
 import Base from "../../layouts/Base.astro";
 import { ui } from "../../copy/ui.ts";
 import type { Locale } from "../../i18n/locales.ts";
@@ -31,7 +30,7 @@ const jsonLd = [
 ];
 ---
 <Base locale={locale} page="" title={t.title} description={t.description} jsonLd={jsonLd}>
-  <SloganText kicker={t.kicker} text={t.slogan} />
+  <Slogan kicker={t.kicker} text={t.slogan} />
   <div class="opening">
     <p class="lead">{t.lead}</p>
     <div class="notice-row"><Notice title={ui[locale].honestStatus}>{t.status}</Notice></div>
@@ -46,21 +45,21 @@ const jsonLd = [
         </Sheet>
       ))}
     </div>
-    <div class="actions"><ButtonLink variant="ink" href={pathFor(locale, "projects")}>{t.projects.link}</ButtonLink></div>
+    <div class="actions"><ButtonLink variant="ink" href={pathFor(locale, "projects")} label={t.projects.link} /></div>
   </section>
 
   <section>
     <SectionHeading>{t.critiques.heading}</SectionHeading>
     <p>{t.critiques.body}</p>
-    <div class="actions"><ButtonLink variant="ink" href={pathFor(locale, "criticism")}>{t.critiques.link}</ButtonLink></div>
+    <div class="actions"><ButtonLink variant="ink" href={pathFor(locale, "criticism")} label={t.critiques.link} /></div>
   </section>
 
   <section>
     <SectionHeading>{t.help.heading}</SectionHeading>
     <p>{t.help.body}</p>
     <div class="actions">
-      <ButtonLink variant="primary" href={pathFor(locale, "support")}>{t.help.support}</ButtonLink>
-      <ButtonLink variant="quiet" href={site.github}>{t.help.contribute}</ButtonLink>
+      <ButtonLink variant="primary" href={pathFor(locale, "support")} label={t.help.support} />
+      <ButtonLink variant="quiet" href={site.github} label={t.help.contribute} />
     </div>
   </section>
 
@@ -75,6 +74,6 @@ const jsonLd = [
         </li>
       ))}
     </ul>
-    <div class="actions"><ButtonLink variant="quiet" href={pathFor(locale, "news")}>{t.news.all}</ButtonLink></div>
+    <div class="actions"><ButtonLink variant="quiet" href={pathFor(locale, "news")} label={t.news.all} /></div>
   </section>
 </Base>

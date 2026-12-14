@@ -3,7 +3,7 @@ import { site } from "../data/site.ts";
 
 const mail = `<a href="mailto:${site.contact}">${site.contact}</a>`;
 
-export const contact: Localized<{ title: string; description: string; lead: string; rows: { label: string; value: string }[]; note: string }> = {
+export const contact = {
   en: {
     title: "Contact",
     description: "How to reach Workers' Intelligence Commons: by email, or through the issues of its public repositories.",
@@ -26,4 +26,4 @@ export const contact: Localized<{ title: string; description: string; lead: stri
     ],
     note: "Pour une faille de sécurité, écrivez par e-mail plutôt que dans une issue publique, et dites-le dans l'objet.",
   },
-};
+} as const satisfies Localized<{ title: string; description: string; lead: string; rows: { label: string; value: string }[]; note: string }>;

@@ -5,7 +5,7 @@ export interface Block {
   paragraphs: string[];
 }
 
-export const governance: Localized<{ title: string; description: string; lead: string; constitutionLink: string; statusTitle: string; status: string; blocks: Block[] }> = {
+export const governance = {
   en: {
     title: "Governance",
     description:
@@ -160,4 +160,4 @@ export const governance: Localized<{ title: string; description: string; lead: s
       },
     ],
   },
-};
+} as const satisfies Localized<{ title: string; description: string; lead: string; constitutionLink: string; statusTitle: string; status: string; blocks: Block[] }>;

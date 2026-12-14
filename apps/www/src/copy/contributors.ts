@@ -1,15 +1,7 @@
 import type { Localized } from "../i18n/locales.ts";
 import { site } from "../data/site.ts";
 
-export const contributorsPage: Localized<{
-  title: string;
-  description: string;
-  lead: string;
-  listKicker: string;
-  listHeading: string;
-  empty: string;
-  join: { heading: string; paragraphs: string[] };
-}> = {
+export const contributorsPage = {
   en: {
     title: "Contributors",
     description:
@@ -44,4 +36,12 @@ export const contributorsPage: Localized<{
       ],
     },
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  lead: string;
+  listKicker: string;
+  listHeading: string;
+  empty: string;
+  join: { heading: string; paragraphs: string[] };
+}>;

@@ -7,14 +7,7 @@ export interface WorkSection {
   points: string[];
 }
 
-export const work: Localized<{
-  title: string;
-  description: string;
-  lead: string;
-  summaryHeading: string;
-  summary: { title: string; body: string; href: string }[];
-  sections: WorkSection[];
-}> = {
+export const work = {
   en: {
     title: "How we work",
     description:
@@ -155,4 +148,11 @@ export const work: Localized<{
       },
     ],
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  lead: string;
+  summaryHeading: string;
+  summary: { title: string; body: string; href: string }[];
+  sections: WorkSection[];
+}>;

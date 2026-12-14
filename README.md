@@ -21,10 +21,10 @@ git clone --recurse-submodules https://github.com/Workers-Intelligence-Commons/w
 cd wic-www
 bun install
 bun run dev        # the site on http://localhost:4321
-bun run ready      # type checks, build and dependency license check, as in CI
+bun run ready      # type checks, build, the design system's measures in Chromium and the license check, as in CI
 bun run deploy     # build and deploy both Workers (needs a Cloudflare login)
 ```
 
 ## Licenses
 
-Code under `AGPL-3.0-or-later` (see `LICENSE`). Site text under `CC BY-SA 4.0`. The fonts come from the design system under `OFL-1.1`. The WPT, WIC and hub monograms are not licensed: all rights reserved.
+Code under `AGPL-3.0-or-later` (see `LICENSE`). Site text under `CC BY-SA 4.0`. The fonts come from the design system under `OFL-1.1`. The WPT, WIC and Wica monograms are not licensed: all rights reserved.

@@ -8,16 +8,7 @@ export interface Critique {
   open: string;
 }
 
-export const criticism: Localized<{
-  title: string;
-  description: string;
-  lead: string;
-  counts: { label: string; critiques: string; open: string };
-  contents: string;
-  frame: { heading: string; paragraphs: string[] };
-  labels: { answer: string; open: string };
-  items: Critique[];
-}> = {
+export const criticism = {
   en: {
     title: "Criticism of AI",
     description:
@@ -196,4 +187,13 @@ export const criticism: Localized<{
       },
     ],
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  lead: string;
+  counts: { label: string; critiques: string; open: string };
+  contents: string;
+  frame: { heading: string; paragraphs: string[] };
+  labels: { answer: string; open: string };
+  items: Critique[];
+}>;

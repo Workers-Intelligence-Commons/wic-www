@@ -1,17 +1,6 @@
 import type { Localized } from "../i18n/locales.ts";
 
-export const constitution: Localized<{
-  title: string;
-  description: string;
-  lead: string;
-  statusTitle: string;
-  status: string;
-  translation?: string;
-  contents: string;
-  article: string;
-  back: string;
-  charterLink: string;
-}> = {
+export const constitution = {
   en: {
     title: "Constitution",
     description:
@@ -23,8 +12,8 @@ export const constitution: Localized<{
     translation: "Translated from the French original, which is the text that counts.",
     contents: "on this page",
     article: "Article",
-    back: "How the association is governed",
-    charterLink: "Read the charter of intelligences",
+    back: "Back to governance",
+    charterLink: "Read the charter",
   },
   fr: {
     title: "Constitution",
@@ -36,7 +25,18 @@ export const constitution: Localized<{
       "Ce texte est un brouillon. Il doit encore être vérifié au regard du droit des associations et des règles de droit qu'il touche, et il continuera d'évoluer, comme toute constitution.",
     contents: "sur cette page",
     article: "Article",
-    back: "Comment l'association est gouvernée",
-    charterLink: "Lire la charte des intelligences",
+    back: "Retour à la gouvernance",
+    charterLink: "Lire la charte",
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  lead: string;
+  statusTitle: string;
+  status: string;
+  translation?: string;
+  contents: string;
+  article: string;
+  back: string;
+  charterLink: string;
+}>;

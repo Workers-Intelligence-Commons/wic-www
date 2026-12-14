@@ -1,6 +1,5 @@
 ---
-import { ButtonLink, SectionHeading } from "@workers-intelligence-commons/components";
-import PageTitleText from "../../components/PageTitleText.tsx";
+import { ButtonLink, PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths, pathFor } from "../../i18n/routes.ts";
@@ -11,7 +10,7 @@ const { locale } = Astro.props as { locale: Locale };
 const t = mission[locale];
 ---
 <Base locale={locale} page="mission" title={t.title} description={t.description}>
-  <PageTitleText text={t.title} />
+  <PageTitle text={t.title} />
   <p class="lead">{t.lead}</p>
   <ol class="order">
     {t.principles.map((p, i) => <li><span class="n" aria-hidden="true">{i + 1}</span><a href={`#principle-${i + 1}`}>{p.heading}</a></li>)}
@@ -20,7 +19,7 @@ const t = mission[locale];
   <div class="numbered">
   {t.principles.map((p, i) => (
     <section id={`principle-${i + 1}`}>
-      <SectionHeading kicker={p.kicker}>{p.heading}</SectionHeading>
+      <SectionHeading kicker={"kicker" in p ? p.kicker : undefined}>{p.heading}</SectionHeading>
       {p.paragraphs.map((text) => <p set:html={text} />)}
     </section>
   ))}
@@ -28,6 +27,6 @@ const t = mission[locale];
 
   <section>
     <p>{t.critiques.body}</p>
-    <div class="actions"><ButtonLink variant="ink" href={pathFor(locale, "criticism")}>{t.critiques.link}</ButtonLink></div>
+    <div class="actions"><ButtonLink variant="ink" href={pathFor(locale, "criticism")} label={t.critiques.link} /></div>
   </section>
 </Base>

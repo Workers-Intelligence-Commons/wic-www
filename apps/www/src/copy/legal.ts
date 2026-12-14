@@ -1,7 +1,7 @@
 import type { Localized } from "../i18n/locales.ts";
 import { site } from "../data/site.ts";
 
-export const legal: Localized<{ title: string; description: string; stats: { label: string; items: { value: string; label: string }[] }; blocks: { heading: string; paragraphs: string[] }[] }> = {
+export const legal = {
   en: {
     title: "Legal notice",
     description: "Legal notice of the Workers' Intelligence Commons site: publisher, host, personal data and licenses.",
@@ -78,4 +78,4 @@ export const legal: Localized<{ title: string; description: string; stats: { lab
       },
     ],
   },
-};
+} as const satisfies Localized<{ title: string; description: string; stats: { label: string; items: { value: string; label: string }[] }; blocks: { heading: string; paragraphs: string[] }[] }>;

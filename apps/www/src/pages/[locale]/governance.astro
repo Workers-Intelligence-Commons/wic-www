@@ -1,6 +1,5 @@
 ---
-import { ButtonLink, Notice, SectionHeading } from "@workers-intelligence-commons/components";
-import PageTitleText from "../../components/PageTitleText.tsx";
+import { ButtonLink, Notice, PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths, pathFor } from "../../i18n/routes.ts";
@@ -11,12 +10,12 @@ const { locale } = Astro.props as { locale: Locale };
 const t = governance[locale];
 ---
 <Base locale={locale} page="governance" title={t.title} description={t.description}>
-  <PageTitleText text={t.title} />
+  <PageTitle text={t.title} />
   <div class="opening">
     <p class="lead">{t.lead}</p>
     <div class="notice-row"><Notice title={t.statusTitle}>{t.status}</Notice></div>
   </div>
-  <div class="actions"><ButtonLink variant="primary" href={pathFor(locale, "constitution")}>{t.constitutionLink}</ButtonLink></div>
+  <div class="actions"><ButtonLink variant="primary" href={pathFor(locale, "constitution")} label={t.constitutionLink} /></div>
   {t.blocks.map((b) => (
     <section>
       <SectionHeading>{b.heading}</SectionHeading>

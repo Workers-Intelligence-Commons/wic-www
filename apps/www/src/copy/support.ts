@@ -3,29 +3,7 @@ import { site } from "../data/site.ts";
 
 const mail = `<a href="mailto:${site.contact}">${site.contact}</a>`;
 
-export const support: Localized<{
-  title: string;
-  description: string;
-  kicker: string;
-  slogan: string;
-  lead: string;
-  status: string;
-  pays: { kicker: string; heading: string; items: string[]; after: string };
-  ways: {
-    heading: string;
-    money: { title: string; paragraphs: string[] };
-    compute: { title: string; paragraphs: string[] };
-    work: { title: string; paragraphs: string[]; primary: string; secondary: string };
-  };
-  apart: {
-    kicker: string;
-    heading: string;
-    donations: { title: string; tag: string; body: string };
-    service: { title: string; tag: string; body: string };
-    after: string;
-  };
-  books: { heading: string; body: string; link: string };
-}> = {
+export const support = {
   en: {
     title: "Support",
     description:
@@ -146,4 +124,26 @@ export const support: Localized<{
       link: "Voir la page transparence",
     },
   },
-};
+} as const satisfies Localized<{
+  title: string;
+  description: string;
+  kicker: string;
+  slogan: string;
+  lead: string;
+  status: string;
+  pays: { kicker: string; heading: string; items: string[]; after: string };
+  ways: {
+    heading: string;
+    money: { title: string; paragraphs: string[] };
+    compute: { title: string; paragraphs: string[] };
+    work: { title: string; paragraphs: string[]; primary: string; secondary: string };
+  };
+  apart: {
+    kicker: string;
+    heading: string;
+    donations: { title: string; tag: string; body: string };
+    service: { title: string; tag: string; body: string };
+    after: string;
+  };
+  books: { heading: string; body: string; link: string };
+}>;
