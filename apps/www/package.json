@@ -8,7 +8,7 @@
     "build": "astro build",
     "preview": "wrangler dev",
     "check": "astro check",
-    "test": "bun test worker",
+    "test": "bun test worker test",
     "deploy": "wrangler deploy"
   },
   "dependencies": {

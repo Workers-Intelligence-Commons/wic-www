@@ -25,4 +25,4 @@ Read `README.md` for the layout. These rules apply to every change.
 ## Deploying
 
 - `bun run deploy` deploys both Workers with the Cloudflare account wrangler is logged in to.
-- Regenerate `apps/www/public/og.png` from `apps/www/og/og.html` as described in that file when the slogan or the look changes.
+- `apps/www/public/og.png` and `apps/www/public/favicon.svg` are copies of the design system's brand images: run `bun scripts/brand.ts` in `apps/www` after updating the design system.

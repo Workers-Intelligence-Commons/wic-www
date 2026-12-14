@@ -3,7 +3,7 @@ import { site } from "../data/site.ts";
 
 export interface Project {
   id: string;
-  mark?: "wpt" | "hub";
+  mark?: "wpt" | "wica";
   name: string;
   paragraphs: string[];
   facts: { label: string; value: string }[];
@@ -35,7 +35,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
       },
       {
         id: "wica",
-        mark: "hub",
+        mark: "wica",
         name: "Wica: the applications",
         paragraphs: [
           "Wica is the monorepo of the association's applications. Small packages hold the shared logic, including the harness that runs a model with its tools, and the applications sit on top. The first one is the hub, a chat built on that harness.",
@@ -86,7 +86,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
       },
       {
         id: "wica",
-        mark: "hub",
+        mark: "wica",
         name: "Wica : les applications",
         paragraphs: [
           "Wica est le monorepo des applications de l'association. De petits paquets portent la logique partagée, dont le harness qui fait tourner un modèle avec ses outils, et les applications se posent par-dessus. La première est le hub, un chat construit sur ce harness.",

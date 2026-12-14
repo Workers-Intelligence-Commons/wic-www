@@ -27,7 +27,7 @@ export const legal: Localized<{ title: string; description: string; blocks: { he
       {
         heading: "Licenses",
         paragraphs: [
-          `The code of this site is free software under <code>${site.codeLicense}</code>, and its source is <a href="${site.repositories.www}">public</a>. Its text is under <code>CC BY-SA 4.0</code>. The fonts are under <code>OFL-1.1</code>. The WPT, WIC and hub monograms are not licensed: all rights reserved.`,
+          `The code of this site is free software under <code>${site.codeLicense}</code>, and its source is <a href="${site.repositories.www}">public</a>. Its text is under <code>CC BY-SA 4.0</code>. The fonts are under <code>OFL-1.1</code>. The WPT, WIC and Wica monograms, and the images made from them, are not licensed: all rights reserved.`,
         ],
       },
     ],
@@ -57,7 +57,7 @@ export const legal: Localized<{ title: string; description: string; blocks: { he
       {
         heading: "Licences",
         paragraphs: [
-          `Le code de ce site est un logiciel libre sous <code>${site.codeLicense}</code>, et sa source est <a href="${site.repositories.www}">publique</a>. Ses textes sont sous <code>CC BY-SA 4.0</code>. Les polices sont sous <code>OFL-1.1</code>. Les monogrammes WPT, WIC et hub ne sont pas sous licence : tous droits réservés.`,
+          `Le code de ce site est un logiciel libre sous <code>${site.codeLicense}</code>, et sa source est <a href="${site.repositories.www}">publique</a>. Ses textes sont sous <code>CC BY-SA 4.0</code>. Les polices sont sous <code>OFL-1.1</code>. Les monogrammes WPT, WIC et Wica, et les images faites à partir d'eux, ne sont pas sous licence : tous droits réservés.`,
         ],
       },
     ],

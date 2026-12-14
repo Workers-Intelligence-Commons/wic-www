@@ -34,6 +34,14 @@
         "wrangler": "4.166.0",
       },
     },
+    "vendor/wic-design-system/packages/brand": {
+      "name": "@workers-intelligence-commons/brand",
+      "version": "0.0.0",
+      "devDependencies": {
+        "@types/bun": "^1.4.4",
+        "typescript": "^7.0.2",
+      },
+    },
     "vendor/wic-design-system/packages/components": {
       "name": "@workers-intelligence-commons/components",
       "version": "0.0.0",
@@ -453,6 +461,8 @@
     "@vscode/emmet-helper": ["@vscode/emmet-helper@2.11.0", "", { "dependencies": { "emmet": "^2.4.3", "jsonc-parser": "^2.3.0", "vscode-languageserver-textdocument": "^1.0.1", "vscode-languageserver-types": "^3.15.1", "vscode-uri": "^3.0.8" } }, "sha512-QLxjQR3imPZPQltfbWRnHU6JecWTF1QSWhx3GAKQpslx7y3Dp6sIIXhKjiUJ/BR9FX8PVthjr9PD6pNwOJfAzw=="],
 
     "@vscode/l10n": ["@vscode/l10n@0.0.18", "", {}, "sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ=="],
+
+    "@workers-intelligence-commons/brand": ["@workers-intelligence-commons/brand@workspace:vendor/wic-design-system/packages/brand"],
 
     "@workers-intelligence-commons/components": ["@workers-intelligence-commons/components@workspace:vendor/wic-design-system/packages/components"],
 
