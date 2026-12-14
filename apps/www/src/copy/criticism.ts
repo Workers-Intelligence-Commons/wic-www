@@ -12,6 +12,7 @@ export const criticism: Localized<{
   title: string;
   description: string;
   lead: string;
+  counts: { label: string; critiques: string; open: string };
   contents: string;
   frame: { heading: string; paragraphs: string[] };
   labels: { answer: string; open: string };
@@ -22,6 +23,7 @@ export const criticism: Localized<{
     description:
       "The criticism made of artificial intelligence, one point at a time: stolen work, hidden labour, concentration of power, ecology, jobs, surveillance, bias, fakes, dependence and hype. What Workers' Intelligence Commons does about each, and what it does not solve.",
     lead: "The criticism made of artificial intelligence, one point at a time: where the association agrees, what it does about it, and what remains unsolved.",
+    counts: { label: "The criticism in figures", critiques: "criticisms", open: "answers, one at a time" },
     contents: "on this page",
     frame: {
       heading: "Who owns the machine",
@@ -110,6 +112,7 @@ export const criticism: Localized<{
     description:
       "Ce qu'on reproche à l'intelligence artificielle, point par point : vol des œuvres, travail caché, concentration du pouvoir, écologie, emploi, surveillance, biais, faux contenus, dépendance et battage. Ce que fait Workers' Intelligence Commons pour chacun, et ce que ça ne résout pas.",
     lead: "Ce qu'on reproche à l'intelligence artificielle, point par point : là où l'association est d'accord, ce qu'elle fait, et ce qui reste sans solution.",
+    counts: { label: "Les critiques en chiffres", critiques: "critiques", open: "réponses, une par une" },
     contents: "sur cette page",
     frame: {
       heading: "À qui appartient la machine",

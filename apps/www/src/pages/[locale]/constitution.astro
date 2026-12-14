@@ -1,5 +1,6 @@
 ---
-import { ButtonLink, Contents, Notice, PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
+import { ButtonLink, Contents, Notice, SectionHeading } from "@workers-intelligence-commons/components";
+import PageTitleText from "../../components/PageTitleText.tsx";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths, pathFor } from "../../i18n/routes.ts";
@@ -16,12 +17,12 @@ const contents = [
 ];
 ---
 <Base locale={locale} page="constitution" title={t.title} description={t.description}>
-  <PageTitle>{t.title}</PageTitle>
+  <PageTitleText text={t.title} />
   <div class="opening">
     <p class="lead">{t.lead}</p>
     <div class="notice-row"><Notice title={t.statusTitle}>{t.status}</Notice></div>
   </div>
-  {t.translation && <p class="aside">{t.translation} <a href={pathFor("fr", "constitution")} hreflang="fr" lang="fr">Version française</a></p>}
+  {t.translation && <p class="note">{t.translation} <a href={pathFor("fr", "constitution")} hreflang="fr" lang="fr">Version française</a></p>}
 
   <div class="charter-layout">
     <div class="charter-nav"><Contents title={t.contents} items={contents} /></div>

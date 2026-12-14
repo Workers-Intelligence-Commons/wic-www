@@ -1,5 +1,6 @@
 ---
-import { ButtonLink, PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
+import { ButtonLink, SectionHeading } from "@workers-intelligence-commons/components";
+import PageTitleText from "../components/PageTitleText.tsx";
 import Base from "../layouts/Base.astro";
 import { pathFor } from "../i18n/routes.ts";
 import { ui } from "../copy/ui.ts";
@@ -8,7 +9,7 @@ const t = ui.en.notFound;
 const fr = ui.fr.notFound;
 ---
 <Base locale="en" page="404" title={t.title} description={t.description} alternates={[]} noindex>
-  <PageTitle kicker="404">{t.heading}</PageTitle>
+  <PageTitleText kicker="404" text={t.heading} />
   <p>{t.body}</p>
   <div class="actions"><ButtonLink variant="ink" href={pathFor("en")}>{t.back}</ButtonLink></div>
   <section lang="fr">

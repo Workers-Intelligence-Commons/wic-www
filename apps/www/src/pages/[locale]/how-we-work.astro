@@ -1,5 +1,6 @@
 ---
-import { PageTitle, SectionHeading, Sheet } from "@workers-intelligence-commons/components";
+import { SectionHeading, Sheet } from "@workers-intelligence-commons/components";
+import PageTitleText from "../../components/PageTitleText.tsx";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths } from "../../i18n/routes.ts";
@@ -11,9 +12,10 @@ const t = work[locale];
 const tones = ["red", "ochre", "ink"] as const;
 ---
 <Base locale={locale} page="how-we-work" title={t.title} description={t.description}>
-  <PageTitle>{t.title}</PageTitle>
+  <PageTitleText text={t.title} />
   <p class="lead">{t.lead}</p>
 
+  <SectionHeading>{t.summaryHeading}</SectionHeading>
   <div class="sheets sheets-row">
     {t.summary.map((item, i) => (
       <Sheet tone={tones[i % 3]} title={item.title}>

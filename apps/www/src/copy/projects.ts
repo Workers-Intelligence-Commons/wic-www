@@ -11,12 +11,20 @@ export interface Project {
   link: string;
 }
 
-export const projects: Localized<{ title: string; description: string; lead: string; items: Project[] }> = {
+export const projects: Localized<{ title: string; description: string; lead: string; stats: { label: string; items: { value: string; label: string }[] }; items: Project[] }> = {
   en: {
     title: "Projects",
     description:
       "The first projects of Workers' Intelligence Commons: WPT, an open language model trained only on clearly licensed text; Wica, the applications; and the WIC design system.",
     lead: "The association works on artificial intelligence in general, whatever its form. These three repositories are its first projects, not its final shape. All are public, all under the same copyleft, and each says plainly what works and what does not yet.",
+    stats: {
+      label: "The projects in figures",
+      items: [
+        { value: "3", label: "public repositories" },
+        { value: "1", label: "copyleft, the same for all three" },
+        { value: "0", label: "model published yet" },
+      ],
+    },
     items: [
       {
         id: "wpt",
@@ -38,7 +46,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
         mark: "wica",
         name: "Wica: the applications",
         paragraphs: [
-          "Wica is the monorepo of the association's applications. Small packages hold the shared logic, including the harness that runs a model with its tools, and the applications sit on top. The first one is the hub, a chat built on that harness.",
+          "Wica is the monorepo of the association's applications. Small packages hold the shared logic, and the applications sit on top. The first one is a chat, which runs a model with its tools on the association's harness.",
           "No application depends on a mandatory outside service, so every one of them can be hosted by anyone.",
         ],
         facts: [
@@ -56,7 +64,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
         ],
         facts: [
           { label: "license", value: `${site.codeLicense}, fonts under OFL-1.1` },
-          { label: "status", value: "used by this site and the hub" },
+          { label: "status", value: "used by this site and by Wica" },
         ],
         repository: site.repositories.designSystem,
         link: "Open the design system",
@@ -68,6 +76,14 @@ export const projects: Localized<{ title: string; description: string; lead: str
     description:
       "Les premiers projets de Workers' Intelligence Commons : WPT, un modèle de langage ouvert entraîné seulement sur des textes aux licences claires ; Wica, les applications ; et le design system de WIC.",
     lead: "L'association travaille sur l'intelligence artificielle en général, quelle que soit sa forme. Ces trois dépôts sont ses premiers projets, pas sa forme finale. Tous sont publics, tous sous le même copyleft, et chacun dit franchement ce qui marche et ce qui ne marche pas encore.",
+    stats: {
+      label: "Les projets en chiffres",
+      items: [
+        { value: "3", label: "dépôts publics" },
+        { value: "1", label: "copyleft, le même pour les trois" },
+        { value: "0", label: "modèle publié pour l'instant" },
+      ],
+    },
     items: [
       {
         id: "wpt",
@@ -89,7 +105,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
         mark: "wica",
         name: "Wica : les applications",
         paragraphs: [
-          "Wica est le monorepo des applications de l'association. De petits paquets portent la logique partagée, dont le harness qui fait tourner un modèle avec ses outils, et les applications se posent par-dessus. La première est le hub, un chat construit sur ce harness.",
+          "Wica est le monorepo des applications de l'association. De petits paquets portent la logique partagée, et les applications se posent par-dessus. La première est un chat, qui fait tourner un modèle avec ses outils sur le harness de l'association.",
           "Aucune application ne dépend d'un service extérieur obligatoire : n'importe qui peut toutes les héberger.",
         ],
         facts: [
@@ -107,7 +123,7 @@ export const projects: Localized<{ title: string; description: string; lead: str
         ],
         facts: [
           { label: "licence", value: `${site.codeLicense}, polices sous OFL-1.1` },
-          { label: "état", value: "utilisé par ce site et par le hub" },
+          { label: "état", value: "utilisé par ce site et par Wica" },
         ],
         repository: site.repositories.designSystem,
         link: "Ouvrir le design system",

@@ -1,5 +1,6 @@
 ---
-import { PageTitle } from "@workers-intelligence-commons/components";
+import { Stats } from "@workers-intelligence-commons/components";
+import PageTitleText from "../../components/PageTitleText.tsx";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths } from "../../i18n/routes.ts";
@@ -10,7 +11,8 @@ const { locale } = Astro.props as { locale: Locale };
 const t = legal[locale];
 ---
 <Base locale={locale} page="legal" title={t.title} description={t.description}>
-  <PageTitle>{t.title}</PageTitle>
+  <PageTitleText text={t.title} />
+  <Stats label={t.stats.label} items={t.stats.items} />
   <div class="prose">
     {t.blocks.map((b) => (
       <section class="section">

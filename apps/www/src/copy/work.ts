@@ -11,6 +11,7 @@ export const work: Localized<{
   title: string;
   description: string;
   lead: string;
+  summaryHeading: string;
   summary: { title: string; body: string; href: string }[];
   sections: WorkSection[];
 }> = {
@@ -19,6 +20,7 @@ export const work: Localized<{
     description:
       "How Workers' Intelligence Commons builds its AI: sources with clear licenses and named decisions, training kept to what is needed, fair work for the people who build it, and its own tools.",
     lead: "A tool that claims to serve workers has to be made in a way workers could accept. These are the rules the project holds itself to, from what its intelligences learn from to the people who do the work.",
+    summaryHeading: "In short",
     summary: [
       { title: "Sources", body: "Every source traced, with a clear right of use, admitted by a named person.", href: "#sources" },
       { title: "Training", body: "Small first, measured, and never more than needed.", href: "#training" },
@@ -75,7 +77,7 @@ export const work: Localized<{
         intro: "The association works with its own tools wherever they exist, and fixes them when they fall short.",
         points: [
           "This site is built with the association's design system, like its applications.",
-          "The hub, its chat, runs on the harness published in Wica.",
+          "Wica's chat runs on the association's own harness.",
           "The corpus lives in WPT's depot and is reviewed through its own web application.",
           "No application depends on a mandatory outside service, so anyone can host the whole thing.",
           "The work happens in public repositories, and anything useful learned along the way is published.",
@@ -88,6 +90,7 @@ export const work: Localized<{
     description:
       "Comment Workers' Intelligence Commons construit son IA : des sources aux licences claires et aux décisions signées, un entraînement limité au nécessaire, un travail juste pour celles et ceux qui la construisent, et ses propres outils.",
     lead: "Un outil qui prétend servir les travailleur·euses doit être fabriqué d'une façon que les travailleur·euses pourraient accepter. Voici les règles que le projet s'impose, de ce dont ses intelligences apprennent jusqu'aux personnes qui font le travail.",
+    summaryHeading: "En bref",
     summary: [
       { title: "Sources", body: "Chaque source tracée, avec un droit d'usage clair, admise par une personne nommée.", href: "#sources" },
       { title: "Entraînement", body: "Petit d'abord, mesuré, et jamais plus que nécessaire.", href: "#training" },
@@ -144,7 +147,7 @@ export const work: Localized<{
         intro: "L'association travaille avec ses propres outils partout où ils existent, et les répare quand ils ne suffisent pas.",
         points: [
           "Ce site est construit avec le design system de l'association, comme ses applications.",
-          "Le hub, son chat, tourne sur le harness publié dans Wica.",
+          "Le chat de Wica tourne sur le harness de l'association.",
           "Le corpus vit dans le dépôt de textes de WPT et se relit dans sa propre application web.",
           "Aucune application ne dépend d'un service extérieur obligatoire : n'importe qui peut tout héberger.",
           "Le travail se fait dans des dépôts publics, et tout ce qui est utile appris en chemin est publié.",

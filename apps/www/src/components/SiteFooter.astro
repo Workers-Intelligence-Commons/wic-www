@@ -16,5 +16,5 @@ const t = ui[Astro.props.locale];
     {t.footerNav.map((item) => <li><a href={pathFor(Astro.props.locale, item.page)}>{item.label}</a></li>)}
     <li><a href={site.repositories.www}>{t.repository}</a></li>
   </ul>
-  <p class="aside">{t.footerNote}</p>
+  <p class="note">{t.footerNote}</p>
 </footer>

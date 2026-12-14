@@ -1,10 +1,18 @@
 import type { Localized } from "../i18n/locales.ts";
 import { site } from "../data/site.ts";
 
-export const legal: Localized<{ title: string; description: string; blocks: { heading: string; paragraphs: string[] }[] }> = {
+export const legal: Localized<{ title: string; description: string; stats: { label: string; items: { value: string; label: string }[] }; blocks: { heading: string; paragraphs: string[] }[] }> = {
   en: {
     title: "Legal notice",
     description: "Legal notice of the Workers' Intelligence Commons site: publisher, host, personal data and licenses.",
+    stats: {
+      label: "What this site collects",
+      items: [
+        { value: "0", label: "scripts run in your browser" },
+        { value: "1", label: "cookie, only to remember your language" },
+        { value: "0", label: "personal data collected" },
+      ],
+    },
     blocks: [
       {
         heading: "Publisher",
@@ -35,6 +43,14 @@ export const legal: Localized<{ title: string; description: string; blocks: { he
   fr: {
     title: "Mentions légales",
     description: "Mentions légales du site de Workers' Intelligence Commons : éditeur, hébergeur, données personnelles et licences.",
+    stats: {
+      label: "Ce que ce site recueille",
+      items: [
+        { value: "0", label: "script exécuté dans votre navigateur" },
+        { value: "1", label: "cookie, seulement pour retenir la langue" },
+        { value: "0", label: "donnée personnelle collectée" },
+      ],
+    },
     blocks: [
       {
         heading: "Éditeur",

@@ -25,7 +25,7 @@ export const home: Localized<{
       heading: "The first projects",
       items: [
         { title: "WPT", body: "A language model trained from scratch only on texts whose license is clear.", anchor: "wpt" },
-        { title: "Wica", body: "The applications built on it, starting with a chat, the hub.", anchor: "wica" },
+        { title: "Wica", body: "The applications built on it, starting with a chat.", anchor: "wica" },
         { title: "Design system", body: "The cut-paper look every site and application shares.", anchor: "design-system" },
       ],
       link: "See the projects",
@@ -56,7 +56,7 @@ export const home: Localized<{
       heading: "Les premiers projets",
       items: [
         { title: "WPT", body: "Un modèle de langage entraîné de zéro, uniquement sur des textes dont la licence est claire.", anchor: "wpt" },
-        { title: "Wica", body: "Les applications construites dessus, à commencer par un chat, le hub.", anchor: "wica" },
+        { title: "Wica", body: "Les applications construites dessus, à commencer par un chat.", anchor: "wica" },
         { title: "Design system", body: "L'air de papier découpé que partagent tous les sites et applications.", anchor: "design-system" },
       ],
       link: "Voir les projets",

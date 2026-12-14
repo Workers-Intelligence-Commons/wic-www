@@ -1,5 +1,6 @@
 ---
-import { PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
+import { SectionHeading } from "@workers-intelligence-commons/components";
+import PageTitleText from "../../components/PageTitleText.tsx";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths } from "../../i18n/routes.ts";
@@ -11,7 +12,7 @@ const { locale } = Astro.props as { locale: Locale };
 const t = contributorsPage[locale];
 ---
 <Base locale={locale} page="contributors" title={t.title} description={t.description}>
-  <PageTitle>{t.title}</PageTitle>
+  <PageTitleText text={t.title} />
   <p class="lead">{t.lead}</p>
 
   <section>
@@ -27,6 +28,8 @@ const t = contributorsPage[locale];
 
   <section>
     <SectionHeading>{t.join.heading}</SectionHeading>
-    {t.join.paragraphs.map((text) => <p set:html={text} />)}
+    <ol class="order">
+      {t.join.paragraphs.map((text, i) => <li><span class="n" aria-hidden="true">{i + 1}</span><span set:html={text} /></li>)}
+    </ol>
   </section>
 </Base>

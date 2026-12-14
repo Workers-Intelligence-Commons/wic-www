@@ -1,5 +1,6 @@
 ---
-import { Contents, PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
+import { Contents, SectionHeading, Stats } from "@workers-intelligence-commons/components";
+import PageTitleText from "../../components/PageTitleText.tsx";
 import Base from "../../layouts/Base.astro";
 import type { Locale } from "../../i18n/locales.ts";
 import { localePaths } from "../../i18n/routes.ts";
@@ -14,8 +15,15 @@ const contents = [
 ];
 ---
 <Base locale={locale} page="criticism" title={t.title} description={t.description}>
-  <PageTitle>{t.title}</PageTitle>
+  <PageTitleText text={t.title} />
   <p class="lead">{t.lead}</p>
+  <Stats
+    label={t.counts.label}
+    items={[
+      { value: String(t.items.length), label: t.counts.critiques },
+      { value: String(t.items.length), label: t.counts.open },
+    ]}
+  />
 
   <div class="section"><Contents title={t.contents} items={contents} /></div>
 
