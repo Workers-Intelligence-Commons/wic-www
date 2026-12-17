@@ -6,10 +6,12 @@
 // translation and is not hashed. `bun run test` fails when a frozen file no longer matches its
 // SHA-256 here, or when a file and this list disagree.
 //
-// To publish a new version: copy the text from Notion into a new file named by the day and its rank
-// in that day (`2027-02-10-1`, then `2027-02-10-2`), whose second line names that version, add it at
-// the end of its list here with the SHA-256 of the French file, and timestamp the French file with
-// OpenTimestamps (`ots stamp`), which writes the `.ots` proof beside it.
+// To publish a new version, run `bun run text:publish <text> <french.md> <english.md>` from the
+// repository root. It names the version by the day and its rank in that day (`2027-02-10-1`, then
+// `2027-02-10-2`), writes both files with that name on their third line, adds the version at the end
+// of its list here with the SHA-256 of the French file, and timestamps the French file with
+// OpenTimestamps, which writes the `.ots` proof beside it. Once Bitcoin has confirmed it, a few hours
+// later, `bun run text:upgrade` completes the proof. `bun run text:verify` checks the published files.
 
 export const textSlugs = ["bylaws", "constitution", "charter"] as const;
 export type TextSlug = (typeof textSlugs)[number];
@@ -36,9 +38,15 @@ export interface TextVersion {
 
 /** Every version of each text, oldest first. */
 export const textVersions: Record<TextSlug, readonly TextVersion[]> = {
-  bylaws: [{ id: "2026-12-17-1", sha256: "61226e85944256b6b68bc51a5cd359b53c0bf20094eb48dc83f92d53d3d33094" }],
-  constitution: [{ id: "2026-12-17-1", sha256: "e101b7405b4aa03d5994ba0ffff98fd80482d13fbd5afb83189533eee400825c" }],
-  charter: [{ id: "2026-12-17-1", sha256: "76a92d2fca3dd4f101c3289d9bbf07573b37dc61ba111bb8211f8e6841abef4f" }],
+  bylaws: [
+    { id: "2026-12-17-1", sha256: "61226e85944256b6b68bc51a5cd359b53c0bf20094eb48dc83f92d53d3d33094" },
+  ],
+  constitution: [
+    { id: "2026-12-17-1", sha256: "e101b7405b4aa03d5994ba0ffff98fd80482d13fbd5afb83189533eee400825c" },
+  ],
+  charter: [
+    { id: "2026-12-17-1", sha256: "76a92d2fca3dd4f101c3289d9bbf07573b37dc61ba111bb8211f8e6841abef4f" },
+  ],
 };
 
 export function latestVersion(text: TextSlug): TextVersion {

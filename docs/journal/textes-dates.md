@@ -132,3 +132,29 @@ Demande : mettre à jour dans Notion ce qui restait (page du site, etc.), faire 
 - `bun run frozen`: 9 published files still hold what was published in origin/main.
 - The `.ots.bak` files that `ots upgrade` leaves were deleted.
 - Next: `bun run ready`, commit with the pre-approved message, push, CI, deploy, check the live proofs.
+
+## Proofs published (Claude, main session)
+
+- Commit 2ec5ec8 "Complete the timestamp proofs of the founding texts", message read back: no added lines. Pushed.
+- CI run 50086499905: success; the frozen check accepted the completed proofs against fe61acf.
+- `bun run deploy`: wic-www version ad23b0c0-0f6c-4833-af30-a2abd4b5d1ac.
+- Live check: the first download right after deploying still served the old proofs; one minute later the three live `.ots` files were byte-identical to the repository, and each matched the merkle root of Bitcoin block 980552.
+- Scratchpad files removed. No background job left. This entry is not committed.
+
+## Version and fingerprints written into Notion (Claude, main session)
+
+- Request: "Tu peux les mettre dans mon notion du coup, la version et le chat 256" (read "chat 256" as SHA-256).
+- Procès-verbal de l'assemblée constitutive (https://app.notion.com/p/42a5621246e281f0a945f61f0b818378): first resolution now cites version 2026-12-17-1, `workers-intelligence-commons.org/fr/bylaws/2026-12-17-1/` and SHA-256 61226e85…3094 in full. "Encore à réunir": the signed copy must be exactly 2026-12-17-1; if the bylaws change, publish a new version and update the resolution.
+- Compte rendu de la première réunion du collège (https://app.notion.com/p/42a5621246e2810f9a57eff9acdf4a13): first decision cites constitution 2026-12-17-1 with e101b740…825c, second decision cites charter 2026-12-17-1 with 76a92d2f…ef4f, both in full. "Encore à réunir" rewritten the same way.
+- Both pages read back after editing: values match `src/data/texts.ts`. Other brackets (heure, date, lieu, votes, signature) untouched.
+
+## Commands to publish, complete and verify versions (Claude, main session)
+
+- User question: easy scripts to add a new version, "sign" it (the word is horodater, timestamp) and verify it, for us or for anyone. Answer given: none existed; timestamp is not a signature, the signature stays the record's.
+- User choice: both publish and verify, without reading Notion: the command takes a path to a Markdown file the user prepares by hand.
+- Built in `scripts/texts/`: `publish.ts` (`bun run text:publish <text> <french.md> <english.md>`: id from today in Paris and rank, version line written as line 3 (replacing one already there), files written, registry entry appended, `ots stamp`), `upgrade.ts` (`bun run text:upgrade`: upgrades proofs without a Bitcoin attestation, removes `.bak`), `verify.ts` + `ots-block.py` (`bun run text:verify [text] [id] [--local]`: SHA-256 against registry, proof digest, Bitcoin block merkle root from blockstream.info). `common.ts` shared.
+- English file required by publish, because the site and tests need both languages.
+- Registry `src/data/texts.ts` reformatted to one version per line; header comment now names the commands. README sentence added. Site copy `versions.verify` (en and fr) now points to opentimestamps.org and to `bun run text:verify`.
+- Checks: verify on the live site, 3 OK (block 980552); --local OK; modified file → FAILED and exit 1; another text's proof → FAILED; publish of a test charter → 2026-12-17-2 then -3, line 3 right in both languages, site tests 24 pass; first line not a title → refused; upgrade on all-complete → "Every proof is complete"; on the test proofs → "still waiting"; verify on a pending proof → "waiting for Bitcoin". Test versions removed, registry restored. The two test digests were sent to the public OpenTimestamps calendars by `ots stamp`.
+- `bun run ready`: 0 errors, 21 pass, frozen check passes, licenses accepted.
+- Next: commit message to approve.

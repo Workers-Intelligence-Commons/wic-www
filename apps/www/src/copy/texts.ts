@@ -57,7 +57,7 @@ export const textPages = {
       intro:
         "Each version keeps its own address and never changes. To cite this text in a record, give the address of the version and the SHA-256 fingerprint of its French file, because the fingerprint changes if a single character of the text changes. An OpenTimestamps proof shows that the file existed, as it is, on the day it was frozen.",
       verify:
-        "To check a version, download its French file and its proof. Then run sha256sum on the file and compare the result with the fingerprint shown here, and run ots verify on the proof.",
+        "To check a version, download its French file and its proof, then drop both on opentimestamps.org, which names the Bitcoin block that dates them. sha256sum on the file gives the fingerprint to compare with the one shown here. From the site's repository, bun run text:verify runs both checks.",
       draft: "draft",
       sha256: "SHA-256 of the French file",
       french: "French text",
@@ -113,7 +113,7 @@ export const textPages = {
       intro:
         "Chaque version garde sa propre adresse et ne change plus. Pour citer ce texte dans un procès-verbal ou un compte rendu, on donne l'adresse de la version et l'empreinte SHA-256 de son fichier en français, car l'empreinte change si un seul caractère du texte change. Une preuve OpenTimestamps montre que le fichier existait, tel quel, le jour où il a été figé.",
       verify:
-        "Pour vérifier une version, on télécharge son fichier en français et sa preuve. On lance ensuite sha256sum sur le fichier et on compare le résultat à l'empreinte donnée ici, puis on lance ots verify sur la preuve.",
+        "Pour vérifier une version, on télécharge son fichier en français et sa preuve, puis on les dépose tous les deux sur opentimestamps.org, qui donne le bloc Bitcoin qui les date. sha256sum sur le fichier donne l'empreinte à comparer à celle affichée ici. Depuis le dépôt du site, bun run text:verify fait les deux vérifications.",
       draft: "brouillon",
       sha256: "SHA-256 du fichier en français",
       french: "texte en français",
