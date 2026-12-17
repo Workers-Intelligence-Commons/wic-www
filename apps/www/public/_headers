@@ -7,3 +7,10 @@
 
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
+
+/texts/*.md
+  Content-Type: text/markdown; charset=utf-8
+
+/texts/*.ots
+  Content-Type: application/octet-stream
+  Content-Disposition: attachment
