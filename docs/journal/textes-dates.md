@@ -121,3 +121,14 @@ Demande : mettre à jour dans Notion ce qui restait (page du site, etc.), faire 
 - Fait : `scripts/check-frozen-texts.ts`, lancé par `bun run frozen` et par `bun run ready`. Il compare `apps/www/public/texts/` avec un commit de base (FROZEN_BASE, sinon origin/main) : un fichier publié ne peut être ni modifié ni supprimé ; une preuve `.ots` peut changer seulement si elle atteste la même empreinte (lue dans son en-tête : 31 octets d'en-tête, version 0x01, opération SHA-256 0x08, puis les 32 octets de l'empreinte, vérifié sur la preuve des statuts). CI : `fetch-depth: 0` et FROZEN_BASE = base de la pull request ou commit d'avant le push.
 - Essais du contrôle (base HEAD) : aucun changement → passe ; texte français modifié → échoue ; traduction supprimée → échoue ; preuve allongée avec la même empreinte → passe ; preuve d'un autre fichier → échoue ; base absente (premier push d'une branche) → passe avec un message ; base origin/main → passe. Fichiers remis en état après chaque essai. `bun run ready` passe avec ce contrôle.
 - Ce que le contrôle ne couvre pas, choisi par Inaya : un déploiement local de fichiers différents du dépôt.
+- Commit fe61acf « Refuse any change to a published version of the founding texts », approuvé, poussé. CI (run 50068846566) réussie : le contrôle a comparé avec e2334f3, 9 fichiers publiés intacts.
+- Inaya a approuvé d'avance le message du commit des preuves complétées (« Complete the timestamp proofs of the founding texts ») : à la fin de la relance `ots upgrade`, commit des `.ots` et de cette entrée du journal, push, déploiement, puis `ots verify` sur les fichiers du site en ligne.
+
+## Proofs completed (Claude, main session)
+
+- The background `ots upgrade` loop exited 0: "Success! Timestamp complete" for the three French files.
+- `ots info`: each proof now holds `BitcoinBlockHeaderAttestation(980552)`; the pending calendar attestations stay in the file.
+- `ots verify` needs a local Bitcoin node, which this machine does not have. Instead, a script (opentimestamps library) computed each proof's commitment and compared it with the merkle root of block 980552 from blockstream.info: OK for all three. Block time: 17 December 2026, 13:49:10 UTC. File digests in the proofs match `src/data/texts.ts`.
+- `bun run frozen`: 9 published files still hold what was published in origin/main.
+- The `.ots.bak` files that `ots upgrade` leaves were deleted.
+- Next: `bun run ready`, commit with the pre-approved message, push, CI, deploy, check the live proofs.
