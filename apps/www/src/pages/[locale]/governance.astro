@@ -15,7 +15,10 @@ const t = governance[locale];
     <p class="lead">{t.lead}</p>
     <div class="notice-row"><Notice title={t.statusTitle}>{t.status}</Notice></div>
   </div>
-  <div class="actions"><ButtonLink variant="primary" href={pathFor(locale, "constitution")} label={t.constitutionLink} /></div>
+  <div class="actions">
+    <ButtonLink variant="primary" href={pathFor(locale, "bylaws")} label={t.bylawsLink} />
+    <ButtonLink href={pathFor(locale, "constitution")} label={t.constitutionLink} />
+  </div>
   {t.blocks.map((b) => (
     <section>
       <SectionHeading>{b.heading}</SectionHeading>

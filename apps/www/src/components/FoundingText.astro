@@ -1,0 +1,116 @@
+---
+// One version of a founding text, with its status, its contents and the list of its versions. The
+// page of a text shows its latest version; the page of a version shows that version, frozen.
+import { ButtonLink, Contents, Notice, PageTitle, SectionHeading } from "@workers-intelligence-commons/components";
+import Base from "../layouts/Base.astro";
+import type { Locale } from "../i18n/locales.ts";
+import { pathFor } from "../i18n/routes.ts";
+import { textPages } from "../copy/texts.ts";
+import { latestVersion, proofPath, textFilePath, textVersions, type TextSlug, type TextVersion, versionDay } from "../data/texts.ts";
+import { parseText, type Block } from "../texts/document.ts";
+import { readTextFile } from "../texts/files.ts";
+
+interface Props {
+  locale: Locale;
+  text: TextSlug;
+  version: TextVersion;
+  /** True on the page of one version, which never changes. */
+  frozen?: boolean;
+}
+const { locale, text, version, frozen = false } = Astro.props;
+const t = textPages[locale];
+const page = t[text];
+const doc = parseText(readTextFile(text, version.id, locale));
+const latest = latestVersion(text);
+const dateFormat = new Intl.DateTimeFormat(locale === "en" ? "en-GB" : "fr-FR", { dateStyle: "long", timeZone: "UTC" });
+const longDate = (day: string) => dateFormat.format(new Date(`${day}T00:00:00Z`));
+const versionLine = (v: TextVersion) => t.versionOf.replace("{id}", v.id).replace("{date}", longDate(versionDay(v.id)));
+const versionPath = (v: TextVersion) => `${pathFor(locale, text)}${v.id}/`;
+const adopted = version.adoption;
+const contents = doc.sections.map((s) => ({ href: `#${s.id}`, label: s.id.startsWith("title-") && s.kicker ? `${s.kicker.charAt(0).toUpperCase()}${s.kicker.slice(1)}. ${s.title}` : s.title }));
+contents.push({ href: "#versions", label: t.versions.heading });
+type Article = Extract<Block, { kind: "article" }>;
+const isArticle = (b: Block): b is Article => b.kind === "article";
+---
+<Base locale={locale} page={text} title={frozen ? `${page.title}, ${version.id}` : page.title} description={page.description} noindex={frozen}>
+  <PageTitle text={page.title} />
+  <div class="opening">
+    <p class="lead">{page.lead}</p>
+    <div class="notice-row">
+      {adopted ? (
+        <Notice title={t.adoptedTitle}>
+          {`${versionLine(version)} ${t.adoptedBy[adopted.by].replace("{date}", longDate(adopted.date))} `}
+          {adopted.record && <a href={adopted.record}>{t.record}</a>}
+        </Notice>
+      ) : (
+        <Notice title={t.draftTitle}>{`${versionLine(version)} ${page.draft}`}</Notice>
+      )}
+    </div>
+  </div>
+  {frozen && (
+    <p class="note">
+      {t.frozen}
+      {latest.id !== version.id && <> {t.latestIs} <a href={versionPath(latest)}>{latest.id}</a>.</>}
+    </p>
+  )}
+  {t.translation && <p class="note">{t.translation} <a href={versionPath(version).replace(/^\/en\//, "/fr/")} hreflang="fr" lang="fr">{t.frenchVersion}</a></p>}
+
+  <div class="charter-layout">
+    <div class="charter-nav"><Contents title={t.contents} items={contents} /></div>
+    <div class="charter-body">
+      {doc.intro.length > 0 && (
+        <section class="charter">
+          {doc.intro.map((b) => b.kind === "paragraph" && <p>{b.text}</p>)}
+        </section>
+      )}
+      {doc.sections.map((s) => (
+        <section id={s.id} class="charter">
+          <SectionHeading kicker={s.kicker}>{s.title}</SectionHeading>
+          {s.blocks.map((b) =>
+            isArticle(b) ? (
+              <article id={`article-${b.n}`} class="article">
+                <h3><a class="article-n" href={`#article-${b.n}`} aria-label={`${t.article} ${b.n}`}>{b.n}</a><span>{b.title}</span></h3>
+                {b.blocks.map((p) => p.kind === "paragraph" && <p>{p.text}</p>)}
+              </article>
+            ) : b.kind === "list" ? (
+              <ul class="points">{b.items.map((item) => <li>{item}</li>)}</ul>
+            ) : (
+              <p>{b.text}</p>
+            ),
+          )}
+        </section>
+      ))}
+
+      <section id="versions" class="charter">
+        <SectionHeading kicker={t.versions.kicker}>{t.versions.heading}</SectionHeading>
+        <p>{t.versions.intro}</p>
+        <ol class="versions">
+          {[...textVersions[text]].reverse().map((v) => (
+            <li>
+              <p><a href={versionPath(v)} aria-current={v.id === version.id && frozen ? "page" : undefined}>{versionLine(v)}</a> {v.adoption ? t.adoptedBy[v.adoption.by].replace("{date}", longDate(v.adoption.date)) : `(${t.versions.draft})`}</p>
+              <p class="fingerprint"><span>{t.versions.sha256}</span> <code lang="zxx">{v.sha256}</code></p>
+              <p class="files">
+                <a href={textFilePath(text, v.id, "fr")} hreflang="fr" type="text/markdown">{t.versions.french}</a>,{" "}
+                <a href={textFilePath(text, v.id, "en")} hreflang="en" type="text/markdown">{t.versions.english}</a>,{" "}
+                <a href={proofPath(text, v.id)} type="application/octet-stream">{t.versions.proof}</a>
+              </p>
+            </li>
+          ))}
+        </ol>
+        <p>{t.versions.verify}</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="actions section">
+    {text !== "constitution" && <ButtonLink href={pathFor(locale, "constitution")} label={t.constitutionLink} />}
+    {text === "constitution" && <ButtonLink href={pathFor(locale, "charter")} label={t.charterLink} />}
+    <ButtonLink variant="quiet" href={pathFor(locale, "governance")} label={t.governanceLink} />
+  </div>
+</Base>
+
+<style>
+  .versions { list-style: none; padding: 0; margin: var(--space-6) 0; display: grid; gap: var(--space-6); }
+  .versions p { margin: 0; }
+  .fingerprint code { overflow-wrap: anywhere; font-size: 0.85em; }
+</style>

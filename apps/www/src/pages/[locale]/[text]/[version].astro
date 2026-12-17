@@ -1,0 +1,16 @@
+---
+// The page of one version of a founding text, at an address that never changes.
+import FoundingText from "../../../components/FoundingText.astro";
+import { type Locale, locales } from "../../../i18n/locales.ts";
+import { textSlugs, textVersions, type TextSlug, type TextVersion } from "../../../data/texts.ts";
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) =>
+    textSlugs.flatMap((text) =>
+      textVersions[text].map((version) => ({ params: { locale, text, version: version.id }, props: { locale, text, version } })),
+    ),
+  );
+}
+const { locale, text, version } = Astro.props as { locale: Locale; text: TextSlug; version: TextVersion };
+---
+<FoundingText locale={locale} text={text} version={version} frozen />

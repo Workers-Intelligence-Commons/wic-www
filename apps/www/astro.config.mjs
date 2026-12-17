@@ -16,7 +16,8 @@ export default defineConfig({
         defaultLocale,
         locales: Object.fromEntries(locales.map((l) => [l, l])),
       },
-      filter: (page) => !page.endsWith("/404/"),
+      // Pages of single versions of the founding texts are noindex; the page of each text lists them.
+      filter: (page) => !page.endsWith("/404/") && !/\/\d{4}-\d{2}-\d{2}-\d+\/$/.test(page),
     }),
   ],
 });

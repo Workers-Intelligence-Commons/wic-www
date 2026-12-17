@@ -32,6 +32,7 @@ export const ui = {
         label: "Governance",
         items: [
           { page: "governance", label: "How it is governed" },
+          { page: "bylaws", label: "Bylaws" },
           { page: "constitution", label: "Constitution" },
           { page: "charter", label: "Charter of intelligences" },
           { page: "transparency", label: "Transparency" },
@@ -75,6 +76,7 @@ export const ui = {
         label: "Gouvernance",
         items: [
           { page: "governance", label: "Comment c'est gouverné" },
+          { page: "bylaws", label: "Statuts" },
           { page: "constitution", label: "Constitution" },
           { page: "charter", label: "Charte des intelligences" },
           { page: "transparency", label: "Transparence" },

@@ -1,0 +1,10 @@
+---
+import FoundingText from "../../components/FoundingText.astro";
+import type { Locale } from "../../i18n/locales.ts";
+import { localePaths } from "../../i18n/routes.ts";
+import { latestVersion } from "../../data/texts.ts";
+
+export const getStaticPaths = localePaths;
+const { locale } = Astro.props as { locale: Locale };
+---
+<FoundingText locale={locale} text="bylaws" version={latestVersion("bylaws")} />
